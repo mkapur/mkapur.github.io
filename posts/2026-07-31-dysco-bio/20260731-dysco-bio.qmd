@@ -1,0 +1,84 @@
+---
+title: "Can contrastive identification survive biological data?"
+author: "Maia Kapur"
+date: '2026-07-31'
+slug: dysco-bio
+categories: []
+tags: []
+subtitle: ''
+summary: ''
+authors: [Maia Kapur]
+lastmod: '2026-07-31T11:30:27-07:00'
+featured: yes
+enabled: true
+draft: false
+image: muratore_fig1.jpg
+---
+# Background
+
+A few things motivating this post, which is the first entry in my ["Fables" exercise](https://mkapur.github.io/posts/2026-07-22-starting-fable/20260722-startingfable.html): 
+
+- This observation by [Marc-Andre Schulz](https://www.linkedin.com/feed/update/urn:li:activity:7473325178979241984?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7473325178979241984%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29) that linear models seem to beat NNs when noise is high, which aligns with my biases but seems to contradict advice shared at the deep learning for science workshop I attended last week. Is biology to complicated for AI or not?
+
+- [Muratore et al (2606.13260)](https://arxiv.org/pdf/2606.13260) and associated [LinkedIn post](https://www.linkedin.com/posts/mackenzieweygandtmathis_dysco-cebra-machinelearning-activity-7474721599246614528-q0o4?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAeaT7EB9kLpL0TX0CcA74g4yvVFEKzAU0g): introduce DYSCO to recover the latent state of a complex system, applying it to fMRI data.  The key idea is that it only trains on shared views of a given observations, whcih would include snapshots of a system under a chaning environment. What caught my eye is this worked even given uncertainty; the plots in her post reminded me of time series.
+
+**I wanted to know if Muratore's approach could stand up to the degree of uncertainty** we commonly observe in biological data, and if it could be used to recover latent states from those systems for which we either are darn sure about the shape of the underlying dynamics *or* are uncertain whether there is a deterministic state at all. 
+
+# Problem Statement
+DYSCO and it's ancestor DYNCL are specialized models used to recover latent states from observations. They're a form of symbolic regression, which is a type of machine learning that aims to find mathematical expressions that best fit the data. The key idea behind DYSCO is to identify contrastive features in the data that can help distinguish between different latent states.
+
+In ecology and the life sciences, we have non-linear processes arising in dynamic environments that give rise to noisy data (that we don't observe perfectly to begin with). We also have strong assumptions, often in the form of mechanistic models, that underlie all kinds of fields (e.g., population dynamics, epidemiology, etc.). My question is whether DYSCO can be applied to these types of data and still recover meaningful latent states.
+
+# Setup
+
+I had four system "case studies" in mind:
+
+- Bacterial growth (logistic/Gompertz). This is a simple, low-dimensional system that is well-characterized. The observation challenge here is that we have two views: optical density (OD) readings and plate counts. This case tests recovery at the simple end — what's the minimum data requirement?
+
+- **Fisheries Stock-recruit relationship.** This is a nonlinear, noisy, regime-dependent system. The observation challenge is that we have two survey types. This case tests recovery when the signal is weak and biologically contested.
+
+- **Lotka-Volterra predator-prey.** This is an oscillatory system. The observation challenge is that we have two species observation channels. This case tests recovery of coupled dynamics — the paper validates on oscillatory regimes.
+
+- **SIR epidemic model.** This is a metastable, threshold behavior system. The observation challenge is that we have case counts and seroprevalence as views. This case tests recovery near a dynamical threshold.
+
+...And then, in keeping with my Fable exercise, I threw this at Claude Fable. Prompt is here[^2], resultant code is here.
+
+# Fabled findings
+
+I'll paste some key things that Claude[^1] reported back, then add my comments.
+
+![](outputs/dysco_v2_figure.png)
+
+Claude writes:
+
+>DYSCO's denoising strength and its blind spot are the same mechanism.
+>
+>Panel A confirms the paper's claim on its own terms. Under heavy independent measurement noise (σ=0.8), a single view fails badly (R²≈0.42–0.56), but recovery climbs steeply as you add independent views (→0.93–0.96 by V=5–8). That's the V→∞ guarantee working as advertised.
+>
+>Panel B is the honest catch. DYSCO denoises by keeping what's shared across views. A shared environmental driver is, by definition, shared across views — so DYSCO mistakes it for signal and folds it into the latent. Recovery degrades exactly as in v1, and stock-recruitment (weak signal) collapses to R²≈0 once the shared driver dominates (ρ≥1). More views don't help here; they make it worse, because every extra view carries the same confound.""
+>
+> The better uncertainty handling is real, **but it buys robustness only against the noise the theorem assumes** (independent across views). Against shared environmental forcing — the thing ecologists actually have — the sophistication doesn't rescue you, and can hurt. That's a cleaner "when does it earn its place" argument than v1 alone.
+
+
+# My findings
+
+- This tells me that the intuition we've long had about life science data is clargely correct: that **most shared environmental forcing can't be surmounted by such multi-channel views** and should probably be handled explicitly. 
+
+- **HOWEVER**...I had to poke it to make a heatmap (decomposition of results along the cross-channel correlation and measurement noise axes) to actually show there is a frontier here:
+
+![](outputs/dysco_phase_v2_figure.png)
+
+- ...The paper's guarantee is that the latent state can be recovered with enough views, and the heatmap shows that this is only true when the shared forcing is low. Once the shared forcing is high, the recovery collapses, and more views don't help. **So the clean tradeoff I would've inferred from the DYNCL results (lhs) seem to break down for DYSCO (rhs).**, and suggest the frontier is a) more complex and yet b) more heavily driven by the shared forcing, which aligns with my intuition about biological data.
+
+- We often think about these as one singular dimension, or that the cross-channel correlation (here, $\rho$) is something that must be explicitly modeled (as we handle in  or autoregressive models for geospatial inferences). I'm seeing now that we should consider these as separate *and* we can get great recovery if only one of them is high (good experimental design insight).
+
+- In retrospect, it'd be nice to come up with a few more examples like the stock-recruit, in which we a not so sure that there is a deterministic latent state; the dropoff in latent recovery with uncertainty is striking (especially given that ~0.6 is considered a super great (low) value for $\rho$ in production).
+
+
+----
+
+Cover image is Figure 1 from Muratore et al (2606.13260). [Source](https://arxiv.org/pdf/2606.13260)
+
+[^1]: My Claude Max account re-routed this to Opus 4.8 but I'm keeping the name for the sake of the series.
+
+[^2]: By happy accident I forgot to attach the PDF the first time and Claude did the whole exercise using a minimal DYNCL approach, and concluded that method **could** sufficiently recover the latent state with a clear relationship between channel correlations and observation noise. It found a rapid dropoff in recoverability for the stock-recruit relationship specifically, and produced the lhs of the figure above. 

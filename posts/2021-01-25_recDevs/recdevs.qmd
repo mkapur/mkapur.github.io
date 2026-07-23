@@ -15,6 +15,7 @@ image: recdev-img.jpg
 ---
 
 ```{r, setup, include=FALSE}
+set.seed(42)
 knitr::opts_chunk$set(echo = FALSE)
 options(knitr.table.format = function() {
   if (knitr::is_latex_output()) 'latex' else 'pandoc'
@@ -32,8 +33,7 @@ A recruitment deviation is how much a given year's recruitment *deviates* from w
 Let's quickly refresh what we're talking about when we say the mean or expected recruitment level. Again, using the Bev-Holt as an example, this equation describes the expected number of recruits given a stock spawning biomass (SSB). (This syntax is what's commonly used in Stock Synthesis models: check out my post on [recruitment algebra](https://mkapur.github.io/posts/2020-05-21-recAlg/2020-05-21-recAlg.html#bonus-round-stock-synthesis-recruitment-syntax) for the derivation).
 
 $$ 
-R_{expected} = \frac{SSB 4hR_0}{SSB_0(1-h)+ SSB(5h-1)} 
-$$
+R_{expected} = \frac{SSB 4hR_0}{SSB_0(1-h)+ SSB(5h-1)} $$
 
 $h$ is steepness, or the expected proportion of $R_0$ anticipated at $0.2SSB_0$; $R_0$ and $SSB_0$ are unfished recruitment and unfished spawning biomass, respectively. Given values for these parameters, the "mean" or "expected recruitment" level is what you'd get by plugging in those numbers to the values and reading off the curve:
 
@@ -123,9 +123,7 @@ Rmisc::multiplot(plotlist = list(p1,p2),cols = 2)
 
 Let's think for a second. If we deal in absolutes, the raw (absolute) value of a deviation at high biomass is going to be much larger than the deviation at low biomass. This isn't very helpful if we're trying to quantify the degree to which our stock's recruitment in year $y$ is diverging from expectation. For that reason, we are interested in modeling the errors, or deviations, as *lognormally distributed*. Equation-wise, here's what that looks like. Note that $R_{det}$ is simply the deterministic value of recruitment, which could come from a Bev-Holt, Ricker, you name it.
 
-$$
-R_{expected,y} = R_{det,y}e^{(dev_y-\sigma^2/2)}
-$$
+$$R_{expected,y} = R_{det,y}e^{(dev_y-\sigma^2/2)}$$
 
 Now we'll quickly refresh the idea behind the lognormal distribution and explain what's up with that $-\sigma^2/2$.
 
@@ -161,7 +159,7 @@ legend('topright',
                   'exp(mean(X))','mean(Y)'))
 ```
 
-If $r_y \sim N(\mu=0,\sigma=1)$ and $Y = e^{r_y}$, the expected value of $r_y$ is $\mu$ (zero), and the expected value of $Y$ will be $e^{\mu+\sigma^2/2}$ (`r exp(0+sigma^2/2)`), *not* $e^{\mu}$.
+If $r_y \sim N(\mu=0,\sigma=1)$ and $Y = e^{r_y}$, the expected value of $r_y$ is $\mu$ (zero), and the expected value of $Y$ will be $e^{\mu+\sigma^2/2}$; when $\mu=0$ and $\sigma=1$, that is $e^{1/2} \approx 1.65$, *not* $e^{\mu}$.
 
 Note that $e^{r_y}$, the blue values above, are 1) never less than zero and 2) asymmetrically distributed. This means mathematically is that the expected value, or mean, of $e^{r_y}$ (blue dashed line above) *is in fact not the same* as $exp(mean(r_y))$. Confirm this for yourself below.
 

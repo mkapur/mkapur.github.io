@@ -43,7 +43,7 @@ In this post, I will talk through the math behind the ageing error matrix, and s
 
 # Ageing Error Vector Setup (Stock Synthesis syntax)
 
-Let's pretend we're working with `r abins` age bins ranging from 1 to `r abins` years. For simplicity we will assume that the data reads are also assigned to these same bins; anything read over age `r abins` will be accumulated into `r abins`+ as a plus group.
+Let's pretend we're working with 10 age bins ranging from 1 to 10 years. For simplicity we will assume that the data reads are also assigned to these same bins; anything read over age 10 will be accumulated into 10+ as a plus group.
 
 I'm going to posit vectors of values like you might see in the `data.ss` file of a Stock Synthesis, continuing with the assumption that the ability to precisely read an otolith gets harder with more rings. Thus, both the bias vector and the precision vector increase as a function of $a$.
 

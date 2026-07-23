@@ -1,3 +1,6 @@
 /.quarto/
 .Rproj.user
 deprecated
+
+**/*.quarto_ipynb
+.DS_Store

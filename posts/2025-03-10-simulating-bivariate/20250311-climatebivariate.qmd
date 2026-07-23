@@ -11,6 +11,10 @@ authors: []
 lastmod: '2025-03-10T11:30:27-07:00'
 featured: yes
 image: single_process.png
+# Uses geoR::grf (archived on CRAN, needs a Fortran toolchain). Skip live
+# execution so the site renders anywhere; committed figures are reused.
+execute:
+  eval: false
 ---
 
 # The dream

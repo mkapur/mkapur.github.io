@@ -13,6 +13,8 @@ featured: yes
 image: 48d88113-93ab-4320-809e-6e2ab7368a78.png
 ---
 
+A super common diagnostic tool from ML that could help detect misspecification in processed-based management models.
+
 # Why this matters
 Fisheries science leans heavily on simulation and estimation, and deserves a shared way to communicate the tradeoffs between model performance and confidence. It'd also be great to have **a diagnostic that can tell us what is mis-specified in our model**, especially in the spooky-yet-common situation of an unbiased estimator with correctly-specified standard errors that still produce mis-calibrated confidence interval. 
 

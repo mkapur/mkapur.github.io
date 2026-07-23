@@ -14,6 +14,8 @@ enabled: true
 draft: false
 image: muratore_fig1.png
 ---
+Exploring whether shared environmental forcing can be surmounted by contrastive identification methods like DYSCO, and whether they can recover latent states from biological data.
+
 # Background
 
 A few things motivating this post, which is the first entry in my ["Fables" exercise](https://mkapur.github.io/posts/2026-07-22-starting-fable/20260722-startingfable.html): 

@@ -25,7 +25,7 @@ The first act of my career was industrial fisheries management. I was involved i
 
 **What am I working on these days?**
 
-I’m currently a data scientist at the Pacific Northwest National Laboratory. My goal is to build trustworthy systems for [autonomous/aI driven] computational science, mostly with earth & life sci applications.  
+I’m currently a data scientist at the Pacific Northwest National Laboratory. My goal is to build trustworthy systems for [autonomous, AI driven] computational science, mostly with earth & life sci applications.  
 Current work includes:
 
 - Leading computer-vision based transformer models for scientific data
@@ -34,7 +34,7 @@ Current work includes:
 
 - Designing responsive, interoperable uncertainty quantification systems for autonomous laboratories
 
-- Building open source tools and documentation that connects scientific customers and their agents with data
+- Building open source tools and documentation that connects scientific customers and their agents with facility-scale resources
  
  <div style="display: flex; gap: 10px;">
 email me at:

@@ -39,9 +39,9 @@ I had four system "case studies" in mind:
 
 - **Fisheries Stock-recruit relationship.** This is a nonlinear, noisy, regime-dependent system. The observation challenge is that we have two survey types. This case tests recovery when the signal is weak and biologically contested.
 
-- **Lotka-Volterra predator-prey.** This is an oscillatory system. The observation challenge is that we have two species observation channels. This case tests recovery of coupled dynamics — the paper validates on oscillatory regimes.
+- **Lotka-Volterra predator-prey.** This is an oscillatory system. The observation challenge is that we have two species observation channels. This case tests recovery of coupled dynamics (+ the paper validates on oscillatory regimes).
 
-- **SIR epidemic model.** This is a metastable, threshold behavior system. The observation challenge is that we have case counts and seroprevalence as views. This case tests recovery near a dynamical threshold.
+- **SIR epidemic model.** Threshold behavior system. The observation challenge is that we have case counts and seroprevalence as views. This case tests recovery near a dynamical threshold.
 
 ...And then, in keeping with my Fable exercise, I threw this at Claude Fable. Prompt is here[^2][^3], resultant code is [here](https://github.com/mkapur/mkapur.github.io/tree/master/posts/2026-07-31-dysco-bio/outputs).
 
@@ -64,13 +64,13 @@ Claude writes:
 
 # My findings
 
-- This tells me that the intuition we've long had about life science data is clargely correct: that **most shared environmental forcing can't be surmounted by such multi-channel views** and should probably be handled explicitly. 
+- This tells me that the intuition we've long had about life science data is clargely correct: that **most shared environmental forcing can't be surmounted by such multi-channel views** and should probably be handled explicitly.
 
 - **HOWEVER**...I had to poke it to make a heatmap (decomposition of results along the cross-channel correlation and measurement noise axes) to actually show there is a frontier here:
 
 ![](outputs/dysco_phase_v2_figure.png)
 
-- ...The paper's guarantee is that the latent state can be recovered with enough views, and the heatmap shows that this is only true when the shared forcing is low. Once the shared forcing is high, the recovery collapses, and more views don't help. **So the clean tradeoff I would've inferred from the DYNCL results (lhs) seem to break down for DYSCO (rhs).**, and suggest the frontier is a) more complex and yet b) more heavily driven by the shared forcing, which aligns with my intuition about biological data.
+- ...The paper's guarantee is that the latent state can be recovered with enough views, and the heatmap shows that this is only true when the shared forcing is low. Once the shared forcing is high, the recovery collapses, and more views don't help. **So the clean tradeoff I would've inferred from the DYNCL results (lhs) seem to break down for DYSCO (rhs).**, and suggest the frontier is a) more complex and yet b) more heavily driven by the shared forcing, which aligns with my intuition about biological data. There is a encouraging amount of green on that plot.
 
 - We often think about these as one singular dimension, or that the cross-channel correlation (here, $\rho$) is something that must be explicitly modeled (as we handle in  or autoregressive models for geospatial inferences). I'm seeing now that we should consider these as separate *and* we can get great recovery if only one of them is high (good experimental design insight).
 

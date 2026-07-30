@@ -17,7 +17,7 @@ about:
       text: Google Scholar
       href: https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en
 ---
-I received my PhD from the the School of Aquatic and Fisheries Science at the **University of Washington** in the [Punt Lab](http://puntlab.washington.edu/maia-kapur/). My research was supported by a [NMFS-Sea Grant Population Dynamics Fellowship](https://seagrant.noaa.gov/News/Article/ArtMID/1660/ArticleID/2750/NOAA-Sea-Grant-and-Fisheries-announce-2019-Ecosystem-and-Population-Dynamics-Fellows) awarded in 2019.
+I received my PhD from the the School of Aquatic and Fisheries Science at the **University of Washington** in the [Punt Lab](http://puntlab.washington.edu/maia-kapur/). My research was supported by a NMFS-Sea Grant Population Dynamics Fellowship.
 
 My doctoral work focused on formal evaluations of model-driven decision making in scientific management settings. My simulation background has brought me a deep understanding of generative processes, estimation uncertainty, and benchmarking approaches. Because my origins are in the earth and life sciences, I’m at home working with dynamic systems we can’t perfectly observe. I find this the most exciting frontier for computational research.
 

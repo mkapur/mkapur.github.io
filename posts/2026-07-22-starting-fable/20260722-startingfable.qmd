@@ -15,7 +15,7 @@ draft: false
 image: 1975_CPA_4540.jpg
 ---
 
-Thoughts following a weeklong workshop on deep learning for science, and a plan to explore the tractability of AI in fisheries science through a series of "Fables".
+Thoughts following a weeklong workshop on deep learning for science, and a plan to explore the tractability of AI for the life sciences through a series of "Fables".
 
 This week: I just got back from the [deep learning for science workshop](https://dl4sci-school.lbl.gov/home) at my alma mater, and have had my AI-for-fisheries paper accepted with minor revisions (link forthcoming). I’m glad that paper is getting published, though I’m unsatisfied that we didn’t include a transformer case study in it. A specific transformer application, as part of a mentored Master’s student’s work, is coming shortly. 
 

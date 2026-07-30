@@ -20,7 +20,7 @@ Thoughts following a weeklong workshop on deep learning for science, and a plan 
 This week: I just got back from the [deep learning for science workshop](https://dl4sci-school.lbl.gov/home) at my alma mater, and have had my AI-for-fisheries paper accepted with minor revisions (link forthcoming). I’m glad that paper is getting published, though I’m unsatisfied that we didn’t include a transformer case study in it. A specific transformer application, as part of a mentored Master’s student’s work, is coming shortly. 
 
 <figure>
-  <img src="26637.jpg" alt="Description of image" width = "500" height = "400">
+  <img src="27247.jpg" alt="Description of image" width = "800" height = "350">
   <figcaption>PNNL contingent at dl4sci 2026. Folks are tagged on my releated LinkedIn post [here](https://www.linkedin.com/posts/maiakapur_dl4sci-deeplearning-ugcPost-7485721658511503360-M2Ja/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAeaT7EB9kLpL0TX0CcA74g4yvVFEKzAU0g).</figcaption>
 </figure>
 

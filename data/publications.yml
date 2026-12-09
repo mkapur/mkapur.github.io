@@ -1,0 +1,543 @@
+# Single source of truth for publications.
+# type:   peer-reviewed · preprint · assessment · technical-report
+# status: published · preprint · in-review · hidden   (hidden never renders)
+# links:  list of {label, url}; labels DOI, PDF, Report, arXiv, Code. No link -> omit `links`.
+# date:   ISO date for sorting (YYYY-01-01 when only the year is known)
+# Entries are kept newest-first in each section; keep that order when adding.
+
+# ---------------------------------------------------------------- Preprints
+- id: adept-2026
+  authors: "Kapur, M., Boe, T., Jerger, A., Rigor, P."
+  year: 2026
+  title: "Federation Is Nearly Free, Reasoning Is Not: Tradeoffs for AI Co-Scientists in Protein Characterization Workflows"
+  venue: "arXiv:2608.25215"
+  type: preprint
+  status: preprint
+  project: adept
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2608.25215"}
+    - {label: PDF,   url: "https://arxiv.org/pdf/2608.25215v1"}
+  date: 2026-08-25
+
+# ---------------------------------------------------------------- Peer-reviewed
+# Source: CV (Maia_Kapur_Resume_AI_Scientist.docx, "in preparation" excluded); DOIs/volumes from Crossref.
+
+- id: survey-bias-2026
+  authors: "Kapur, M., Morell, A., & Siple, M."
+  year: 2026
+  title: "Eco-evolutionary drivers of survey bias and consequences for fisheries stock assessment"
+  venue: "ICES Journal of Marine Science, 83, fsag022"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1093/icesjms/fsag022"}
+  date: 2026-03-01
+
+- id: hmm-sablefish-2025
+  authors: "Kapur, M., Rogers, L., Goethel, D. R., et al."
+  year: 2025
+  title: "Hidden Markov mark-recapture modeling highlights transboundary exchange for Northeast Pacific sablefish"
+  venue: "Fisheries Research, 289, 107498"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2025.107498"}
+  date: 2025-09-01
+
+- id: diagnostics-good-practices-2025
+  authors: "Kapur, M., Ducharme-Barth, N., Oshima, M., & Carvalho, F."
+  year: 2025
+  title: "Good practices, trade-offs, and precautions for model diagnostics in integrated stock assessments"
+  venue: "Fisheries Research, 281, 107206"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2024.107206"}
+  date: 2025-01-01
+
+- id: generalized-gamma-2025
+  authors: "Monnahan, C. C., Siple, M. C., Thorson, J. T., Spencer, P. D., Kapur, M., & Hulson, P.-J. F."
+  year: 2025
+  title: "Testing the validity of lognormal likelihoods for abundance indices using the generalized gamma distribution"
+  venue: "ICES Journal of Marine Science, 82(5), fsaf071"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1093/icesjms/fsaf071"}
+  date: 2025-05-01
+
+- id: sablefish-range-wide-2024
+  authors: "Kapur, M., Haltuch, M., Connors, B., Berger, A., Holt, K., Marshall, K., & Punt, A. E."
+  year: 2024
+  title: "Range-wide contrast in management outcomes for transboundary Northeast Pacific sablefish"
+  venue: "Canadian Journal of Fisheries and Aquatic Sciences, 81, 810–827"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1139/cjfas-2024-0008"}
+  date: 2024-07-01
+
+- id: spm-good-practices-2024
+  authors: "Kokkalis, A., Berg, C. W., Kapur, M., et al."
+  year: 2024
+  title: "Good practices for surplus production models"
+  venue: "Fisheries Research, 275, 107010"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2024.107010"}
+  date: 2024-07-01
+
+- id: natural-mortality-review-2023
+  authors: "Maunder, M., Hamel, O., Lee, H., Piner, K., Cope, J., Punt, A. E., Ianelli, J., Castillo-Jordán, C., Kapur, M., & Methot, R."
+  year: 2023
+  title: "A review of estimation methods for natural mortality and their performance in the context of fishery stock assessment"
+  venue: "Fisheries Research, 257, 106489"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2022.106489"}
+  date: 2023-01-01
+
+- id: spatial-reference-points-2021
+  authors: "Kapur, M., Siple, M., Olmos, M., et al."
+  year: 2021
+  title: "Equilibrium reference point calculations for the next generation of spatial assessments"
+  venue: "Fisheries Research, 244, 106132"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2021.106132"}
+  date: 2021-12-01
+
+- id: diagnostics-cookbook-2021
+  authors: "Carvalho, F., Winker, H., Courtney, D., Kapur, M., et al."
+  year: 2021
+  title: "A cookbook for using model diagnostics in integrated stock assessments"
+  venue: "Fisheries Research, 240, 105959"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2021.105959"}
+  date: 2021-08-01
+
+- id: sablefish-growth-2020
+  authors: "Kapur, M., Haltuch, M., Connors, B., et al."
+  year: 2020
+  title: "Oceanographic features delineate growth zonation in Northeast Pacific sablefish"
+  venue: "Fisheries Research, 222, 105414"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2019.105414"}
+  date: 2020-02-01
+
+- id: jabba-select-2020
+  authors: "Winker, H., Carvalho, F., Thorson, J. T., Kell, L. T., Parker, D., Kapur, M., et al."
+  year: 2020
+  title: "JABBA-Select: Incorporating life history and fisheries’ selectivity into surplus production models"
+  venue: "Fisheries Research, 222, 105355"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2019.105355"}
+  date: 2020-02-01
+
+- id: jabba-2018
+  authors: "Winker, H., Carvalho, F., & Kapur, M."
+  year: 2018
+  title: "JABBA: Just Another Bayesian Biomass Assessment"
+  venue: "Fisheries Research, 204, 275–288"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.fishres.2018.03.010"}
+  date: 2018-08-01
+
+- id: pelagic-sharks-2018
+  authors: "Carvalho, F., Lee, H. H., Piner, K. R., Kapur, M., & Clarke, S. C."
+  year: 2018
+  title: "Can the status of pelagic shark populations be determined using simple fishery indicators?"
+  venue: "Biological Conservation, 228, 195–204"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1016/j.biocon.2018.09.034"}
+  date: 2018-12-01
+
+- id: coral-reef-fishes-2018
+  authors: "Taylor, B. M., Brandl, S. J., Kapur, M., et al."
+  year: 2018
+  title: "Bottom-up processes mediated by social systems drive demographic traits of coral-reef fishes"
+  venue: "Ecology, 99, 642–651"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1002/ecy.2127"}
+  date: 2018-01-23
+
+- id: tropical-climate-2017
+  authors: "Kapur, M., & Franklin, E. C."
+  year: 2017
+  title: "Simulating future climate impacts on tropical fisheries: are contemporary spatial fishery management strategies sufficient?"
+  venue: "Canadian Journal of Fisheries and Aquatic Sciences, 74, 1974–1989"
+  type: peer-reviewed
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.1139/cjfas-2016-0200"}
+  date: 2017-11-01
+
+# ---------------------------------------------------------------- Assessments
+# (old page: "Risk and Status Assessments Used for Industrial Fisheries Management", 20 entries)
+- id: ai-pcod-2024
+  authors: "Spies, I., Kapur, M., Barbeaux, S., Haltuch, M., Hulson, P., Ortiz, I., Spencer, L., and Lowe, S."
+  year: 2024
+  title: "Assessment of the Pacific Cod stock in the Aleutian Islands"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/AIpcod.pdf"}
+  date: 2024-01-01
+
+- id: goa-flathead-2024
+  authors: "Kapur, M."
+  year: 2024
+  title: "Assessment of the Flathead Sole Stock in the Gulf of Alaska"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/GOAflathead.pdf"}
+  date: 2024-01-01
+
+- id: bsai-flathead-2024
+  authors: "Kapur, M."
+  year: 2024
+  title: "Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/BSAIflathead.pdf"}
+  date: 2024-01-01
+
+- id: goa-pop-2023
+  authors: "Kapur, M., Hulson, P. and Williams, B."
+  year: 2023
+  title: "Assessment of the Pacific Ocean Perch Stock in the Gulf of Alaska"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOApop.pdf"}
+  date: 2023-01-01
+
+- id: goa-flathead-2023
+  authors: "Kapur, M."
+  year: 2023
+  title: "Assessment of the Flathead Sole Stock in the Gulf of Alaska"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOAflathead.pdf"}
+  date: 2023-01-01
+
+- id: bsai-flathead-2023
+  authors: "Kapur, M."
+  year: 2023
+  title: "Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/BSAIflathead.pdf"}
+  date: 2023-01-01
+
+- id: goa-flathead-2022
+  authors: "Kapur, M. and Monnahan, C."
+  year: 2022
+  title: "Assessment of the Flathead Sole Stock in the Gulf of Alaska"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/GOAflathead.pdf"}
+  date: 2022-01-01
+
+- id: bsai-flathead-2022
+  authors: "Kapur, M."
+  year: 2022
+  title: "Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/BSAIflathead.pdf"}
+  date: 2022-01-01
+
+- id: goa-flathead-2021
+  authors: "Kapur, M."
+  year: 2021
+  title: "Assessment of the Flathead Sole Stock in the Gulf of Alaska"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/GOAflathead.pdf"}
+  date: 2021-01-01
+
+- id: bsai-flathead-2021
+  authors: "Kapur, M."
+  year: 2021
+  title: "Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands"
+  venue: "North Pacific Fishery Management Council"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIflathead.pdf"}
+  date: 2021-01-01
+
+- id: sablefish-update-2021
+  authors: "Kapur, M., Lee, Q., Haltuch, M., Gertseva, V., and Hamel, O."   # typo fix: Gertserva -> Gertseva
+  year: 2021
+  title: "Status update of the U.S. sablefish stock in 2021"
+  venue: "Pacific Fishery Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. 108 p."   # typo fix: Fisheries -> Fishery
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.pcouncil.org/documents/2021/06/g-5-attachment-5-draft-status-of-sablefish-anoplopoma-fimbria-along-the-us-west-coast-in-2021-electronic-only.pdf/"}
+  date: 2021-01-01
+
+- id: sablefish-status-2019
+  authors: "Haltuch, M., Johnson, K., Tolimieri, N., Kapur, M., and Castillo-Jordán, C."
+  year: 2019
+  title: "Status of the sablefish stock in U.S. waters in 2019"
+  venue: "Pacific Fishery Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. 398 p."   # typo fix: Fisheries -> Fishery
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf"}
+  date: 2019-01-01
+
+- id: china-rockfish-2019
+  authors: "Kapur, M., Hamel, O."
+  year: 2019
+  title: "Catch-only update for China Rockfish in 2019"
+  venue: "Pacific Fishery Management Council, 7700 NE Ambassador Place, Suite 101, Portland, OR 97220-1384"
+  type: assessment
+  status: published
+  date: 2019-01-01
+
+- id: widow-rockfish-2019
+  authors: "Adams, G. D., Kapur, M., McQuaw, K., Thurner, S., Hamel, O.S., Stephens, A. & Wetzel, C. R."
+  year: 2019
+  title: "Stock Assessment Update: Status of Widow Rockfish (Sebastes entomelas) Along the U.S. West Coast in 2019"
+  venue: "Pacific Fishery Management Council, Portland, Oregon"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf"}
+  date: 2019-01-01
+
+- id: blackgill-rockfish-2019
+  authors: "Hamel, O., Kapur, M."   # typo fix: "Hamel, O. Kapur, M.," missing comma
+  year: 2019
+  title: "Catch-only update for Blackgill Rockfish in 2019"
+  venue: "Pacific Fishery Management Council, 7700 NE Ambassador Place, Suite 101, Portland, OR 97220-1384"
+  type: assessment
+  status: published
+  date: 2019-01-01
+
+- id: kona-crab-2018
+  authors: "Kapur, M., Fitchett, M., Yau, A., Carvalho, F."   # typo fix: "Carvalho F." missing comma
+  year: 2019
+  title: "2018 Benchmark Stock Assessment of Main Hawaiian Islands Kona Crab"
+  venue: "NOAA Tech Memo. NMFS-PIFSC-77, 114 p."
+  type: assessment
+  status: published
+  links:
+    - {label: DOI,    url: "https://doi.org/10.25923/7wf2-f040"}
+    - {label: Report, url: "https://www.fisheries.noaa.gov/resource/document/2018-benchmark-stock-assessment-main-hawaiian-islands-kona-crab"}
+  date: 2019-01-01
+
+- id: striped-marlin-2019
+  authors: "ISC (contributor)"
+  year: 2019
+  title: "2019 Benchmark stock assessment and future projections for the Western and Central North Pacific striped marlin"
+  venue: "Honolulu, Hawaii, USA"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "http://isc.fra.go.jp/pdf/ISC19/ISC19_ANNEX11_Stock_Assessment_Report_for_Striped_Marlin.pdf"}
+  date: 2019-01-01
+
+- id: shortfin-mako-2018
+  authors: "ISC (contributor)"
+  year: 2018
+  title: "Stock Assessment of Shortfin Mako Shark in the North Pacific Ocean Through 2016"
+  venue: "No. ISC/18/ANNEX/15. Yeosu, Republic of Korea"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "http://isc.fra.go.jp/pdf/ISC18/ISC_18_ANNEX_15_Shortfin_Mako_Shark_Stock_Assessment_FINAL.pdf"}
+  date: 2018-01-01
+
+- id: deep7-2018
+  authors: "Langseth, B., Syslo, J., Yau, A., Kapur, M., Brodziak, J."
+  year: 2018
+  title: "Stock assessment for the main Hawaiian Islands Deep 7 bottomfish complex in 2018, with catch projections through 2022"
+  venue: "NOAA Tech. Memo. NMFS-PIFSC 69, 217"
+  type: assessment
+  status: published
+  links:
+    - {label: Report, url: "https://repository.library.noaa.gov/view/noaa/17252"}
+  date: 2018-01-01
+
+- id: jabba-iotc-2017
+  authors: "Winker, H., Carvalho, F., Kapur, M., Parker, D., Kerwath, S."
+  year: 2017
+  title: "JABBA goes IOTC: Just Another Bayesian Biomass Assessment for Indian Ocean Blue shark and swordfish"
+  venue: "No. IOTC-2017-WPB15-INF02"
+  type: assessment
+  status: published
+  links:
+    - {label: PDF, url: "https://www.iotc.org/sites/default/files/documents/2017/10/IOTC-2017-WPM08-11_Rev_1.pdf"}
+  date: 2017-01-01
+
+# ---------------------------------------------------------------- Technical reports
+# (old page: "Technical Documents Submitted to Fisheries Management Organizations", 12 entries)
+- id: ices-wkecomse-2024
+  authors: "ICES (contributor)"
+  year: 2024
+  title: "Joint ICES-SEAwise Workshop to Quality Assure Methods to Incorporate Environmental Factors and Quantifying Ecological Considerations in Management Strategy Evaluation Tools (WKEcoMSE)"
+  venue: "ICES Scientific Reports"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.17895/ICES.PUB.26661457"}
+  date: 2024-01-01
+
+- id: natural-mortality-2023
+  authors: "Hamel, O., Punt, A.E., Kapur, M. and Maunder, M."
+  year: 2023
+  title: "Natural Mortality: Theory, Estimation, and Application in Fishery Stock Assessment Models"
+  venue: "U.S. Department of Commerce, NOAA Processed Report NMFS-NWFSC-PR-2023-02"   # typo fix: NMFSNWFSC -> NMFS-NWFSC
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.25923/xqv2-2g73"}
+  date: 2023-01-01
+
+- id: sablefish-mse-workshop-2021
+  authors: "Kapur, M., Connors, B., DeVore, J., Fenske, K., Haltuch, M., Key, M."
+  year: 2021
+  title: "Transboundary Sablefish Management Strategy Evaluation (MSE) Workshop Report"
+  venue: "Pacific Fishery Management Council, Supplemental Informational Report 5"
+  type: technical-report
+  status: published
+  links:
+    - {label: PDF, url: "https://www.pcouncil.org/documents/2021/06/supplemental-informational-report-5-council-sponsors-successful-sablefish-management-strategy-evaluation-workshop.pdf/"}
+  date: 2021-01-01
+
+- id: striped-marlin-ss-2019
+  authors: "Carvalho, F., Kapur, M., Ijima, H."
+  year: 2019
+  title: "Comparison between Preliminary Stock Synthesis Models for the 2019 WCNPO Striped Marlin Stock Assessment"
+  venue: "ISC Billfish Working Group, ISC19/BILLWG2/WP4"   # from the ISC working-paper URL
+  type: technical-report
+  status: published
+  links:
+    - {label: PDF, url: "http://isc.fra.go.jp/pdf/BILL/ISC19_BILL_2/ISC19_BILLWG2_WP4.pdf"}
+  date: 2019-01-01
+
+- id: sablefish-workshop-2018
+  authors: "Fenske, K. H., Berger, A. M., Connors, B., Cope, J.M., Cox, S. P., Haltuch, M. A., Hanselman, D. H., Kapur, M., Lacko, L., Lunsford, C., Rodgveller, C., and Williams, B."   # whitespace fixes only
+  year: 2019
+  title: "Report on the 2018 International Sablefish Workshop"
+  venue: "U.S. Dep. Commer., NOAA Tech. Memo. NMFS-AFSC-387, 107 p."
+  type: technical-report
+  status: published
+  links:
+    - {label: PDF, url: "https://www.afsc.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-387.pdf"}
+  date: 2019-01-01
+
+- id: swordfish-size-2018
+  authors: "Sculley, M., Kapur, M., Yau, A."
+  year: 2018
+  title: "Size composition for swordfish Xiphias gladius in the Hawaii-based pelagic longline fishery for 1995-2016"
+  venue: "No. WP-18-003"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.7289/V5/WP-PIFSC-18-003"}
+  date: 2018-01-01
+
+- id: swordfish-cpue-2018
+  authors: "Sculley, M., Yau, A., Kapur, M."
+  year: 2018
+  title: "Standardization of the swordfish Xiphias gladius catch per unit effort data caught by the Hawaii-based longline fishery from 1994-2016 using generalized linear models"
+  venue: "No. WP-18-001"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.7289/V5/WP-PIFSC-18-001"}
+  date: 2018-01-01
+
+- id: oceanic-whitetip-2018
+  authors: "Kapur, M., Yau, A."
+  year: 2018
+  title: "Size Compositions and Sex Ratios of Oceanic Whitetip Sharks and Giant Manta Rays for Longline Fisheries in the Pacific Islands Region"
+  venue: "DR-18-012. Honolulu, HI"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.25923/67hf-bn93"}
+  date: 2018-01-01
+
+- id: jabba-select-p3-2017
+  authors: "Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L."
+  year: 2017
+  title: "Performance evaluation of JABBA-Select against an age-structured simulator and estimation model"
+  venue: "No. MARAM/IWS/2017/Linefish/P3 Performance. Cape Town, South Africa"
+  type: technical-report
+  status: published
+  links:
+    - {label: PDF, url: "https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Linefish_P3.pdf"}   # space encoded as %20
+  date: 2017-01-01
+
+- id: jabba-select-p2-2017
+  authors: "Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L."
+  year: 2017
+  title: "JABBA-Select: an alternative surplus production model to account for changes in selectivity and relative mortality from multiple fisheries"
+  venue: "No. MARAM/IWS/2017/Linefish/P2. Cape Town, South Africa"
+  type: technical-report
+  status: published
+  links:
+    - {label: PDF, url: "https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Linefish_P2.pdf"}   # space encoded as %20
+  date: 2017-01-01
+
+- id: billfish-summary-2017
+  authors: "Kapur, M., Brodziak, J.A., Fletcher, E.J., Yau, A.J."
+  year: 2017
+  title: "Summary of Life History and Stock Assessment Results for Pacific Blue Marlin, Western and Central North Pacific Striped Marlin, and North Pacific Swordfish"
+  venue: "No. WP-17-004"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.7289/V5/WP-PIFSC-17-004"}
+    - {label: PDF, url: "http://www.pifsc.noaa.gov/library/pubs/WP-17-004.pdf"}
+  date: 2017-01-01
+
+- id: swordfish-length-2017
+  authors: "Sculley, M.S., Brodziak, J.A., Yau, A.J., Kapur, M."
+  year: 2017
+  title: "An Exploratory Analysis of Trends in Swordfish (Xiphias gladius) Length Composition Data from the Hawaiian Longline Fishery"
+  venue: "No. WP-17-002"
+  type: technical-report
+  status: published
+  links:
+    - {label: DOI, url: "https://doi.org/10.7289/V5/WP-PIFSC-17-002"}
+    - {label: PDF, url: "https://repository.library.noaa.gov/view/noaa/14862/noaa_14862_DS1.pdf"}
+  date: 2017-01-01

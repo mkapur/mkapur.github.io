@@ -1,0 +1,41 @@
+/*-- scss:defaults --*/
+// Dark palette (default mode). Change colors here; styles.css reads the --mk-* variables below.
+$mk-bg:     #1c1c1d;
+$mk-text:   #e8e8e8;
+$mk-muted:  #9a9a9a;
+$mk-accent: #2698ba;
+$mk-border: #333335;
+
+$body-bg: $mk-bg;
+$body-color: $mk-text;
+$body-secondary-color: $mk-muted;
+$text-muted: $mk-muted;
+$primary: $mk-accent;
+$link-color: $mk-accent;
+$link-hover-color: $mk-accent;
+$link-decoration: none;
+$border-color: $mk-border;
+$hr-border-color: $mk-border;
+$table-border-color: $mk-border;
+$card-border-color: $mk-border;
+$headings-color: $mk-text;
+
+$navbar-bg: $mk-bg;
+$navbar-fg: $mk-muted;
+$navbar-hl: $mk-accent;
+$footer-bg: $mk-bg;
+$footer-fg: $mk-muted;
+$footer-border-color: $mk-border;
+
+/*-- scss:rules --*/
+:root {
+  --mk-bg: #{$mk-bg};
+  --mk-text: #{$mk-text};
+  --mk-muted: #{$mk-muted};
+  --mk-accent: #{$mk-accent};
+  --mk-border: #{$mk-border};
+}
+
+// Links: no underline in dark mode (accent passes contrast at 5.1:1); underline on hover.
+main.content p a, main.content li a { text-decoration: none; }
+main.content p a:hover, main.content li a:hover { text-decoration: underline; }

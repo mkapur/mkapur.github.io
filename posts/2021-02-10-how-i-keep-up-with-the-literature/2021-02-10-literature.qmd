@@ -3,7 +3,7 @@ title: "How I Keep Up With the Literature"
 author: "MSK"
 date: '2021-02-10'
 slug: how-i-keep-up-with-the-literature
-categories: []
+categories: [writing, career]
 tags: []
 subtitle: ''
 summary: ''

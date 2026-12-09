@@ -1,0 +1,128 @@
+# CV entries for cv.qmd. One flat list; `section` decides where an entry appears.
+# Entries are sorted newest first by `sort` (a number or date you choose, e.g. the start year).
+# Sources: Kapur_CV_AITrust.docx and Maia's LinkedIn highlights (Dec 2026).
+#
+# section: education    fields: degree, institution, field, details (optional list)
+# section: positions    fields: dates, title, organization, group, details (optional list)
+# section: leadership   fields: dates, role, organization, details (optional list or string)
+# section: awards       fields: year, name, note (optional)
+#
+# Examples (fake; copy, uncomment, and edit):
+#
+# - section: education
+#   sort: 2000
+#   degree: "Ph.D., Example Studies"
+#   institution: "Example University"
+#   field: "Department of Examples"
+#   details:
+#     - "Example detail line."
+#
+# - section: positions
+#   sort: 2000
+#   dates: "20XX–present"
+#   title: "Example Scientist"
+#   organization: "Example Laboratory"
+#   group: "Example Group"
+#   details:
+#     - "Example detail line."
+#
+# - section: leadership
+#   sort: 2000
+#   dates: "20XX–20XX"
+#   role: "Example Chair"
+#   organization: "Example Society"
+#   details: "Example detail line."
+#
+# - section: awards
+#   sort: 2000
+#   year: "20XX"
+#   name: "Example Award"
+#   note: "Example note."
+
+# ---------------------------------------------------------------- positions
+- section: positions
+  sort: 2025
+  dates: "2025–present"
+  title: "Data Scientist III (2026–present) · Data Scientist II (2025–2026)"
+  organization: "Pacific Northwest National Laboratory, Richland, WA"
+  group: "Environmental Molecular Sciences Laboratory (EMSL)"
+
+- section: positions
+  sort: 2021
+  dates: "2021–2025"
+  title: "Applied Scientist (Mathematical Statistician)"
+  organization: "NOAA Fisheries"
+
+- section: positions
+  sort: 2018
+  dates: "2018–2023"
+  title: "Research Scientist (Ph.D. candidate)"
+  organization: "University of Washington"
+
+- section: positions
+  sort: 2016
+  dates: "2016–2018"
+  title: "Data Scientist"
+  organization: "Research Corporation of the University of Hawaiʻi"
+
+# ---------------------------------------------------------------- education
+- section: education
+  sort: 2
+  degree: "Deep Learning for Science School"
+  path: https://dl4sci-school.lbl.gov/
+  institution: "Berkeley Lab / UC Berkeley"
+  field: "Competitive admission"
+
+- section: education
+  sort: 3
+  degree: "Ph.D., Aquatic & Fishery Sciences"
+  institution: "University of Washington"
+  field: "Quantitative modeling. Advisor: André E. Punt"
+  details:
+    - "Dissertation: [A Transboundary Management Strategy Evaluation for Northeast Pacific Sablefish](https://digital.lib.washington.edu/researchworks/items/a144be7b-3ea4-4644-8f2a-8be18217556f/full)."
+    - "NMFS–Sea Grant Population Dynamics Fellow."
+
+- section: education
+  sort: 1
+  degree: "B.Sc., Environmental Science"
+  institution: "University of California, Berkeley"
+
+# ---------------------------------------------------------------- leadership & service
+- section: leadership
+  sort: 2026
+  dates: "2026"
+  role: "Invited expert panelist, Data Integration and Modeling"
+  organization: "EMSL–JGI Joint User Meeting"
+
+- section: leadership
+  sort: 2024
+  dates: "2022–2024"
+  role: "International expert reviewer (by invitation)"
+  organization: "ICES–SEAwise (2024) · Atlantic States Marine Fisheries Commission (2023) · Fisheries and Oceans Canada (2022)"
+
+- section: leadership
+  sort: 2025
+  dates: "2025–present"
+  role: "Editorial board member"
+  organization: "Fisheries Research"
+
+- section: leadership
+  sort: 2022
+  dates: "ongoing"
+  role: "Peer reviewer"
+  organization: "Fish and Fisheries · ICES Journal of Marine Science · Canadian Journal of Fisheries and Aquatic Sciences · Methods in Ecology and Evolution · Mathematics · Applied Mathematics"
+
+- section: leadership
+  sort: 2021
+  dates: "2021"
+  role: "Co-organizer"
+  organization: "[Center for the Advancement of Population Assessment Methodology (CAPAM)](https://www.capamresearch.org/) international workshop on natural mortality"
+
+# ---------------------------------------------------------------- awards
+- {section: awards, sort: 2026, year: "2026", name: "EMSL Merit Award", note: "Cross-organizational data model leadership"}
+- {section: awards, sort: 2024, year: "2024", name: "NOAA Special Acts Award"}
+- {section: awards, sort: 2023.2, year: "2023", name: "University of Washington Faculty Merit Award"}
+- {section: awards, sort: 2023.1, year: "2023", name: "NOAA On-the-Spot Award (×2)"}
+- {section: awards, sort: 2022, year: "2022", name: "University of Washington Finishing Fellowship"}
+- {section: awards, sort: 2019.2, year: "2019", name: "NMFS/Sea Grant Population Dynamics Fellowship", path: "https://seagrant.noaa.gov/communities/students/graduate-fellows/nmfs-sg-fellowship/nmfs-sea-grant-alumni/", note: "$146,000; one of six national recipients"}
+- {section: awards, sort: 2019.1, year: "2019", name: "RStudio::conf Diversity Scholarship"}

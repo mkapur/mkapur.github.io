@@ -1,13 +1,13 @@
 ---
 title: "Current thinking in AI 4 Life Sciences, and starting 'Fables'"
-author: "Maia Kapur"
+author: "Maia S. Kapur"
 date: '2026-07-22'
 slug: starting-fable
-categories: []
+categories: [writing, AI for science]
 tags: []
 subtitle: ''
 summary: ''
-authors: [Maia Kapur]
+authors: [Maia S. Kapur]
 lastmod: '2026-07-22T11:30:27-07:00'
 featured: yes
 enabled: true

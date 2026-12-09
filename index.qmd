@@ -1,44 +1,41 @@
 ---
-title: "Maia Sosa Kapur"
-subtitle: "ai & data science for the earth"
-website: 
-    search: true
-about:
-  template: trestles
-  image: 2025_headshot_grey.jpeg
-  links:  
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/maiakapur/
-    - icon: github
-      text: Github
-      href: https://github.com/mkapur
-    - icon: google
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en
+pagetitle: "Maia S. Kapur"
+body-classes: mk-section-page mk-home
+website:
+  search: true
+listing:
+  - id: current-projects
+    contents: data/projects.yml
+    type: grid
+    grid-columns: 3
+    image-height: 160px
+    max-description-length: 500
+    fields: [image, title, subtitle, description, categories]
+    include:
+      status: "active"
+    sort: "date desc"
 ---
-I received my PhD from the the School of Aquatic and Fisheries Science at the **University of Washington** in the [Punt Lab](http://puntlab.washington.edu/maia-kapur/). My research was supported by a NMFS-Sea Grant Population Dynamics Fellowship.
 
-My doctoral work focused on formal evaluations of model-driven decision making in scientific management settings. My simulation background has brought me a deep understanding of generative processes, estimation uncertainty, and benchmarking approaches. Because my origins are in the earth and life sciences, I’m at home working with dynamic systems we can’t perfectly observe. I find this the most exciting frontier for computational research.
+::: {.home-header}
+# **Maia** S. Kapur {.home-name .unnumbered .unlisted}
+[ai & data science for life on Earth]{.home-tagline}
+:::
 
-The first act of my career was industrial fisheries management. I was involved in both producing science that directly informed decisions affecting $100mm assets, and leading the development of cutting edge methods in diagnostics and model evals that have been used for scientific decision making in over nineteen countries. You can see my publications in both categories by clicking the tabs above.
+::: {.home-intro}
+::: {.home-bio}
+I build ways to tell when a model's output can be trusted enough to act on, in autonomous laboratories that use AI-driven science workflows, mostly for the earth and life sciences.
 
-**What am I working on these days?**
+I'm a data scientist at Pacific Northwest National Laboratory. I lead computer-vision transformer work on scientific data, co-lead EMSL's [Assured AI Campaigns and research](https://www.emsl.pnnl.gov/proposals/type/community-science-campaigns/assured-si-autonomous-biology) on trust in self-driving/autonomous biology, and build open tools that connect scientists and their agents to facility-scale resources.
 
-I’m currently a data scientist at the Pacific Northwest National Laboratory. My goal is to build trustworthy systems for [autonomous, AI driven] computational science, mostly with earth & life sci applications.  
-Current work includes:
+Before PNNL I worked in industrial fisheries management. I produced forecasts & inferential science that directly informed decisions on $100mm assets, and led the development of diagnostics and model evals now used for scientific decision-making in more than nineteen countries. I received my PhD from the School of Aquatic and Fisheries Science at the University of Washington ([Punt Lab](https://sites.uw.edu/puntlab/research/research-themes/)), supported by an NMFS–Sea Grant Population Dynamics Fellowship.
+:::
 
-- Leading computer-vision based transformer models for scientific data
+::: {.home-photo}
+![](2025_headshot_grey.jpeg){fig-alt="Headshot of Maia S. Kapur"}
+:::
+:::
 
-- Developing rigorous model evaluation suites for agentic workflows 
+## current projects
 
-- Designing responsive, interoperable uncertainty quantification systems for autonomous laboratories
-
-- Building open source tools and documentation that connects scientific customers and their agents with facility-scale resources
- 
- <div style="display: flex; gap: 10px;">
-email me at:
-<figure>
-  <img src="email.png" height = "30" width = "100">
-</figure>
-</div>
+::: {#current-projects}
+:::

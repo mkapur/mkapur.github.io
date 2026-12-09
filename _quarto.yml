@@ -1,27 +1,64 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!PLAN.md"
+    - "!HOWTO-update.md"
 
 website:
-  title: "Maia Sosa Kapur" 
+  title: "Maia S. Kapur"
   navbar:
+    title: false
     left:
+      - icon: envelope
+        href: "mailto:%6B%61%70%75%72%2E%6D%72%40%67%6D%61%69%6C%2E%63%6F%6D"
+        aria-label: Email
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/mkapur
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/maiakapur/
+        aria-label: LinkedIn
+      - text: "{{< fa brands orcid >}}"
+        href: https://orcid.org/0000-0002-1781-169X
+        aria-label: ORCID
+    right:
       - href: index.qmd
-        text: About
-      - href: posts.qmd
-        text: Blog Posts
-      - href: media.qmd
-        text: Media & Talks
-      - publications.qmd
-      - href: https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en
-        text: Google Scholar
-
+        text: about
+      - href: publications.qmd
+        text: publications
+      - href: writing.qmd
+        text: writing & talks
+      - href: cv.qmd
+        text: cv
+  page-footer:
+    center:
+      - text: "© 2026 Maia S. Kapur"
+      - icon: envelope
+        href: "mailto:%6B%61%70%75%72%2E%6D%72%40%67%6D%61%69%6C%2E%63%6F%6D"
+        aria-label: Email
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/mkapur
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/maiakapur/
+        aria-label: LinkedIn
+      - text: "{{< fa brands orcid >}}"
+        href: https://orcid.org/0000-0002-1781-169X
+        aria-label: ORCID
 
 format:
   html:
-    theme: solar
+    theme:
+      dark: [darkly, theme-common.scss, theme-dark.scss]
+      light: [cosmo, theme-common.scss, theme-light.scss]
+    respect-user-color-scheme: false   # always open in dark, whatever the OS setting
     css: styles.css
-    toc: true
-
-
-
+    toc: false

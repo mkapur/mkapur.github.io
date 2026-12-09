@@ -2,6 +2,7 @@
 title: "Video: Interview with STEMworks HI"
 image: STEM-logo-fin.png
 date: "2015-12-11"
+categories: [talks and videos]
 ---
 {{< video https://vimeo.com/148701960 >}}
 

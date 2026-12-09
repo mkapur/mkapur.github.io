@@ -3,6 +3,7 @@ title: "Video: NOAA Library National Assessment Seminar 2022"
 editor: visual
 image: logo.png
 date: "2022-07-07"
+categories: [talks and videos]
 ---
 
 {{< video https://www.youtube.com/watch?v=Wc-DcfMLLj8 >}}

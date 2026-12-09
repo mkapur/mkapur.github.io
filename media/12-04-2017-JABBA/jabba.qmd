@@ -3,6 +3,7 @@ title: "JABBA Bayesian Model Makes International News"
 editor: visual
 date: "12-04-2017"
 image: 1280_sGrCEJf7Kf21.png
+categories: [press]
 ---
 
 The impacts of the JABBA model[^1] are gaining widespread attention, with recent press releases close to home with NOAA Fisheries and as far as South Africa with [this feature story](https://www.pressreader.com/south-africa/cape-times/20171204/281865823798799) from Cape Town News.

@@ -3,7 +3,7 @@ title: "Leveraging try_again() for error catching in MSEs"
 author: MSK
 date: '2022-12-10'
 slug: testthat-mse
-categories: []
+categories: [writing, fisheries]
 tags: []
 subtitle: ''
 summary: ''

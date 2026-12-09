@@ -3,7 +3,7 @@ title: "How I studied for my PhD qualifying exam"
 author: MSK
 date: '2020-01-01'
 slug: how-studied-quals
-categories: []
+categories: [writing, career]
 tags: []
 subtitle: ''
 summary: '' 

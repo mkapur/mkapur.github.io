@@ -3,7 +3,7 @@ title: 'Length-based Processes in an Age-Structured Model'
 author: 'MSK'
 date: '2022-05-02'
 slug: len-age-conv
-categories: []
+categories: [writing, fisheries]
 tags: []
 subtitle: ''
 summary: '' 

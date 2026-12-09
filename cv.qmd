@@ -1,0 +1,65 @@
+---
+title: "cv"
+body-classes: mk-section-page
+listing:
+  - id: cv-education
+    contents: data/cv.yml
+    template: _templates/cv-list.ejs
+    template-params:
+      noDates: true
+    include: {section: "education"}
+    sort: "sort desc"
+  - id: cv-positions
+    contents: data/cv.yml
+    template: _templates/cv-list.ejs
+    include: {section: "positions"}
+    sort: "sort desc"
+  - id: cv-leadership
+    contents: data/cv.yml
+    template: _templates/cv-list.ejs
+    include: {section: "leadership"}
+    sort: "sort desc"
+  - id: cv-awards
+    contents: data/cv.yml
+    template: _templates/cv-list.ejs
+    include: {section: "awards"}
+    sort: "sort desc"
+  - id: cv-past-projects
+    contents: data/projects.yml
+    template: _templates/cv-list.ejs
+    template-params:
+      hideEmpty: true
+    include: {status: "past"}
+    sort: "date desc"
+---
+
+<!-- [Download PDF](cv.pdf) -->
+
+[Full publication list → publications](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?user=BobRqMkAAAAJ&hl=en)
+
+## positions
+
+::: {#cv-positions}
+:::
+
+## education
+
+::: {#cv-education}
+:::
+
+## leadership & service
+
+::: {#cv-leadership}
+:::
+
+## awards
+
+::: {#cv-awards}
+:::
+
+::: {.listing-section}
+## past projects
+
+::: {#cv-past-projects}
+:::
+:::

@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+// Shared typography and layout for both modes. Colors live in theme-dark.scss / theme-light.scss.
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+$font-family-sans-serif: "Roboto", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$font-size-root: 16px;
+$font-size-base: 1rem;
+$line-height-base: 1.6;
+$headings-font-weight: 300;
+$grid-body-width: 900px;      // main content column
+
+$table-bg: transparent;
+$table-striped-bg: transparent;
+$card-bg: transparent;
+$card-cap-bg: transparent;

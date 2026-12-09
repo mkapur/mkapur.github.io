@@ -3,6 +3,7 @@ title: "Video: AFSC Science Seminar 2025"
 editor: visual
 image: logo.jpg
 date: "2025-04-01"
+categories: [talks and videos]
 ---
 
 {{< video https://players.brightcove.net/659677166001/4b3c8a9e-7bf7-43dd-b693-2614cc1ed6b7_default/index.html?videoId=6371229043112 >}}

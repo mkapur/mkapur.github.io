@@ -1,0 +1,53 @@
+# Keep at most 3 entries with status: active (one row). Retire one to "past" when adding a new one.
+# Project cards for the homepage "Current projects" grid.
+# status: active (shown) · past (kept, not shown on homepage) · hidden (never shown)
+# description formula: scientific object -> decision it informs -> trust layer built
+# subtitle: short role / credit line, shown under the card title
+# image: images/projects/<id>.png, 1200x675 (16:9), < 300 KB, transparent background (works in dark + light)
+
+- id: adept
+  title: "ADEPT: When should an AI co-scientist reason?"
+  path: https://arxiv.org/abs/2608.25215
+  image: images/projects/adept.png
+  image-alt: "Two routes from protein sequence to function: one consistent RL-policy path and several varying LLM-agent paths."
+  subtitle: "Lead author"
+  description: >
+    A controlled benchmark of AI co-scientist workflows for protein-function
+    prediction, weighing accuracy against cost and run-to-run consistency to
+    show when reasoning is worth it.
+  categories: [agent evaluation, reproducibility, protein function]
+  status: active
+  date: 2026-08-25
+
+- id: assured-si
+  title: "Assured SI for Autonomous Biology"
+  path: https://www.emsl.pnnl.gov/proposals/type/community-science-campaigns/assured-si-autonomous-biology
+  image: images/projects/assured-si.png
+  image-alt: "An autonomous experiment loop whose records feed an independent assurance check."
+  subtitle: "Campaign co-lead"
+  description: >
+    An EMSL community campaign building an independent trust layer for
+    self-driving biology labs: diagnostics, a shared reporting standard, and a
+    cross-lab reference dataset.
+  categories: [scientific assurance, uncertainty quantification, self-driving labs]
+  status: active
+  date: 2026-11-05
+
+- id: basalt
+  title: "BASALT"
+  path: https://emsl-computing.github.io/BASALT-Schema/
+  image: images/projects/basalt.png
+  image-alt: "Data provenance chain from sample to run to processing to data product, with an arrow tracing back to the sample."
+  subtitle: "Co-developer"       # 3rd of 8 authors on the v0.1.0 release (Zenodo 10.5281/zenodo.21893602)
+  description: >
+    A shared data schema for EMSL's environmental and microbial measurements,
+    so every data product can be traced back to its original sample.
+  categories: [provenance, reusable data, interoperability]
+  status: active
+  date: 2026-08-11           # v0.1.0 public release
+
+# Optional "past" cards that show adoption (uncomment when ready)
+# - id: ss3diags
+#   title: "ss3diags & JABBA diagnostics"
+#   ...
+#   status: past

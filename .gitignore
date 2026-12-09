@@ -4,3 +4,8 @@ deprecated
 
 **/*.quarto_ipynb
 .DS_Store
+
+# private planning notes
+PLAN.md
+_preview/
+_verify/

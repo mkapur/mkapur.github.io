@@ -3,6 +3,7 @@ title: "Video: Quantitative Seminar 2024"
 editor: visual
 image: logo.png
 date: "2024-05-28"
+categories: [talks and videos]
 ---
 
 

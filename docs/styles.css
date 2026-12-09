@@ -1,1 +1,111 @@
-/* css styles */
+/* Site styles shared by both modes. Colors come from the --mk-* variables
+   defined in theme-dark.scss / theme-light.scss; don't hard-code colors here. */
+
+/* ---------- navbar & footer ---------- */
+.navbar { border-bottom: 1px solid var(--mk-border); box-shadow: none; }
+.nav-footer { border-top: 1px solid var(--mk-border); }
+
+/* ---------- headings: light weight everywhere, including page titles ---------- */
+h1, .h1, h1.title, .quarto-title .title { font-weight: 300; }
+
+/* ---------- section headings on listing pages (body-classes: mk-section-page) ---------- */
+.mk-section-page main h2 {
+  font-weight: 300; color: var(--mk-muted); text-transform: lowercase;
+  border-bottom: none; margin-top: 2rem;
+}
+
+/* Hide a listing section (heading + list) when its listing has no items. */
+.listing-section:has(.pub-list-empty) { display: none; }
+
+/* ---------- publication tables (template: _templates/pub-list.ejs) ---------- */
+.pub-table { font-size: 0.92em; --bs-table-bg: transparent; --bs-table-color: var(--mk-text);
+  --bs-table-border-color: var(--mk-border); --bs-table-accent-bg: transparent; }
+.pub-table > :not(caption) > * > * { background: transparent; border-bottom: 1px solid var(--mk-border); padding: 0.6rem 0.4rem; }
+.pub-table thead th { color: var(--mk-muted); font-weight: 400; font-size: 0.85em; text-transform: lowercase; border-bottom-color: var(--mk-border); }
+.pub-table td, .pub-table th { vertical-align: top; }
+.pub-table .pub-year { width: 4.5em; white-space: nowrap; color: var(--mk-muted); }
+.pub-table .pub-links { width: 9em; text-align: right; }
+.pub-table .pub-title { color: var(--mk-text); font-weight: 400; }
+.pub-table .pub-authors { font-size: 0.9em; margin-top: 0.15em; }
+.pub-table .pub-venue { font-size: 0.88em; color: var(--mk-muted); font-style: italic; }
+.pub-table .pub-link { margin: 0 0 0.25em 0.2em; }
+.pub-table .pub-status { margin-left: 0.35em; vertical-align: 0.1em; }
+
+/* mobile: year beside the entry, link tags underneath it */
+@media (max-width: 575.98px) {
+  .pub-table thead { display: none; }
+  .pub-table tr { display: grid; grid-template-columns: 3.2em 1fr; border-bottom: 1px solid var(--mk-border); }
+  .pub-table > :not(caption) > * > * { border-bottom: none; }
+  .pub-table td.pub-links { grid-column: 2; width: auto; text-align: left; padding-top: 0; }
+  .pub-table .pub-link { margin: 0 0.2em 0.25em 0; }
+}
+
+/* outlined tag used for publication links and status */
+.mk-tag { display: inline-block; border: 1px solid var(--mk-border); border-radius: 999px; color: var(--mk-muted);
+  padding: 0.02em 0.55em; font-size: 0.75em; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.mk-tag-accent { color: var(--mk-accent); border-color: var(--mk-accent); }
+a.mk-tag:hover { text-decoration: none; background: transparent; opacity: 0.8; }
+
+/* ---------- writing & talks listing ---------- */
+.quarto-listing-default .listing-date, .quarto-post .metadata .listing-date { color: var(--mk-muted); }
+.quarto-post { border-bottom: 1px solid var(--mk-border); }
+.quarto-listing-category-title { color: var(--mk-muted); font-weight: 300; text-transform: lowercase; }
+
+/* ---------- homepage ---------- */
+.mk-home #title-block-header { display: none; }
+.home-header { margin: 1.5rem 0 1.5rem; }
+.home-header p { margin: 0.25rem 0 0; }
+.home-name { font-size: 3rem; font-weight: 300; margin: 0; padding: 0; border: none; }
+.home-name strong { font-weight: 500; }
+.home-tagline { color: var(--mk-muted); font-size: 0.95rem; }
+.home-intro { display: grid; grid-template-columns: 65fr 30fr; gap: 5%; align-items: start; }
+.home-photo img { width: 100%; border-radius: 6px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+.home-photo figure, .home-photo p { margin: 0; }
+@media (max-width: 767.98px) {
+  .home-name { font-size: 2.3rem; }
+  .home-intro { grid-template-columns: 1fr; }
+  .home-photo { order: -1; max-width: 220px; }   /* photo above the bio on mobile */
+}
+
+/* space between bio and the first section */
+.mk-home main h2 { margin-top: 2.75rem; }
+
+/* ---------- project grid (3 columns desktop, 1 below 768px) ---------- */
+.quarto-listing-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 767.98px) { .quarto-listing-cols-3 { grid-template-columns: minmax(0, 1fr); } }
+.quarto-grid-item.card { background: transparent; border: 1px solid var(--mk-border); }
+.quarto-grid-item .card-img-top { background: transparent; }
+.quarto-grid-item .card-img-top img,
+.quarto-grid-item img.thumbnail-image { object-fit: contain; background: transparent; }
+.quarto-grid-item .listing-subtitle { color: var(--mk-muted); font-size: 0.9em; }
+/* card body order: title, subtitle, description, categories */
+.quarto-grid-item .card-body { display: flex; flex-direction: column; }
+.quarto-grid-item .card-body .listing-categories { order: 10; margin-top: 0.5rem; }
+
+/* ---------- outlined tags: project cards, post listings, category filter ---------- */
+.quarto-listing .listing-categories .listing-category,
+.quarto-listing-category .category {
+  display: inline-block; background: transparent; color: var(--mk-muted);
+  border: 1px solid var(--mk-border); border-radius: 999px !important;
+  padding: 0.05em 0.6em; font-size: 0.75em; margin: 0 0.25em 0.3em 0;
+  text-transform: none !important;   /* Quarto uppercases listing categories with a more specific rule */
+}
+.quarto-listing .listing-categories .listing-category:hover,
+.quarto-listing-category .category:hover,
+.quarto-listing-category .category.active { color: var(--mk-accent); border-color: var(--mk-accent); }
+
+/* ---------- cv (template: _templates/cv-list.ejs) ---------- */
+.cv-row { display: grid; grid-template-columns: 8.5em 1fr; gap: 1.25rem; padding: 0.6rem 0; border-bottom: 1px solid var(--mk-border); }
+.cv-dates { color: var(--mk-muted); font-size: 0.9em; padding-top: 0.15em; }
+.cv-main { font-size: 1.05em; }
+.cv-org { font-size: 0.95em; }
+.cv-muted { color: var(--mk-muted); font-size: 0.9em; }
+.cv-details { margin: 0.3rem 0 0; padding-left: 1.1rem; font-size: 0.92em; }
+@media (max-width: 575.98px) { .cv-row { grid-template-columns: 1fr; gap: 0.1rem; } }
+.cv-desc { font-size: 0.92em; margin-top: 0.2rem; }
+
+/* writing & talks: smaller thumbnails */
+.quarto-listing-default .quarto-post .thumbnail { flex: 0 0 170px; max-width: 170px; }
+.quarto-listing-default .quarto-post .thumbnail img { height: 110px; width: 100%; object-fit: cover; }
+@media (max-width: 575.98px) { .quarto-listing-default .quarto-post .thumbnail { flex-basis: auto; max-width: 100%; } }
+.cv-row.cv-row-nodates { grid-template-columns: 1fr; }

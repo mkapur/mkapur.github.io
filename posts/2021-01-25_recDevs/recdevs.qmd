@@ -4,7 +4,7 @@ author: "MSK"
 editor: visual
 date: '2021-01-25'
 slug: how-rec-devs
-categories: []
+categories: [writing, fisheries]
 tags: []
 subtitle: ''
 summary: ''
@@ -148,8 +148,8 @@ hist(X,
 hist(exp(X), add = TRUE,
      breaks = seq(0,ceiling(max(exp(X))),0.5),
      col = alpha('blue',0.5))
-abline(v =exp(mean(X)) , lty = 2, lwd = 2, col = 'grey22', add = T )
-abline(v =mean(exp(X)) , lty = 2, lwd = 2, col = 'blue', add = T )
+abline(v =exp(mean(X)) , lty = 2, lwd = 2, col = 'grey22')
+abline(v =mean(exp(X)) , lty = 2, lwd = 2, col = 'blue')
 legend('topright',
        lty = 1, lwd = 5,
        col = c(alpha('grey22',0.5),

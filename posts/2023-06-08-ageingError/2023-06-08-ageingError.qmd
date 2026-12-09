@@ -3,7 +3,7 @@ title: "Ageing Error Matrices - some notes"
 author: "MSK"
 date: '2023-06-08'
 slug: ageerror-notes
-categories: []
+categories: [writing, fisheries]
 tags: []
 subtitle: ''
 summary: ''

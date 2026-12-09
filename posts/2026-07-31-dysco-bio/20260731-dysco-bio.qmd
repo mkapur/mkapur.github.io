@@ -1,13 +1,13 @@
 ---
 title: "Can contrastive identification survive biological data?"
-author: "Maia Kapur"
+author: "Maia S. Kapur"
 date: '2026-07-31'
 slug: dysco-bio
-categories: []
+categories: [writing, ML diagnostics, AI for science]
 tags: []
 subtitle: ''
 summary: ''
-authors: [Maia Kapur]
+authors: [Maia S. Kapur]
 lastmod: '2026-07-31T11:30:27-07:00'
 featured: yes
 enabled: true

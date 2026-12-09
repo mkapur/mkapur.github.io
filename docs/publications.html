@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Applied Science – Maia Sosa Kapur</title>
+<title>Publications &amp; Reports – Maia S. Kapur</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,16 +33,22 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9a628ab9e3d62ef30a23c71ccf77eb8c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e42d34d0c8ca1948184a205577b50e9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-fdd3679379aeff0da1e20bb65900f66e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -70,51 +76,343 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-papers .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-id','listing-authors','listing-year','listing-title','listing-venue','listing-type','listing-status','listing-project','listing-links','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-id","listing-authors","listing-year","listing-title","listing-venue","listing-type","listing-status","listing-project","listing-links","listing-date"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-papers'] = new List('listing-pubs-papers', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-assessments .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-id','listing-authors','listing-year','listing-title','listing-venue','listing-type','listing-status','listing-links','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-id","listing-authors","listing-year","listing-title","listing-venue","listing-type","listing-status","listing-links","listing-date"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-assessments'] = new List('listing-pubs-assessments', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-technical .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-id','listing-authors','listing-year','listing-title','listing-venue','listing-type','listing-status','listing-links','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-id","listing-authors","listing-year","listing-title","listing-venue","listing-type","listing-status","listing-links","listing-date"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-technical'] = new List('listing-pubs-technical', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed mk-section-page fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const darkModeDefault = authorPrefersDark;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Maia Sosa Kapur</span>
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:%6B%61%70%75%72%2E%6D%72%40%67%6D%61%69%6C%2E%63%6F%6D"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=BobRqMkAAAAJ&amp;hl=en"> <i class="bi bi-mortarboard" role="img" aria-label="Google Scholar">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mkapur"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/maiakapur/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0000-0002-1781-169X"> 
+<span class="menu-text"><i class="fa-brands fa-orcid" aria-label="orcid"></i></span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./posts.html"> 
-<span class="menu-text">Blog Posts</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./media.html"> 
-<span class="menu-text">Media &amp; Talks</span></a>
+<span class="menu-text">about</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./publications.html" aria-current="page"> 
-<span class="menu-text">Applied Science</span></a>
+<span class="menu-text">publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://scholar.google.com/citations?user=BobRqMkAAAAJ&amp;hl=en"> 
-<span class="menu-text">Google Scholar</span></a>
+    <a class="nav-link" href="./writing.html"> 
+<span class="menu-text">writing &amp; talks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">cv</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -123,15 +421,14 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Applied Science</h1>
+<h1 class="title">Publications &amp; Reports</h1>
 </div>
 
 
@@ -148,52 +445,1012 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>You can find an up-to-date list of my peer-reviewed publications on <a href="https://scholar.google.com/citations?user=BobRqMkAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-<p>Because much of my work involves risk assessment for and informs the management of industrial resources in the United States and international waters, a large body of my research is contained in grey literature: technical memoranda and formal reports. A list of these publications, and links (where available), is provided below.</p>
-<p><strong>Risk and Status Assessments Used for Indusrial Fisheries Management</strong></p>
-<ol type="1">
-<li><p>Spies, I., Kapur, M., Barbeaux, S., Haltuch, M., Hulson, P., Ortiz, I., Spencer, L., and Lowe, S. Assessment of the Pacific Cod stock in the Aleutian Islands. North Pacific Fishery Management Council, 2024. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/AIpcod.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole Stock in the Gulf of Alaska. North Pacific Fishery Management Council, 2024. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/GOAflathead.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands. North Pacific Fishery Management Council, 2024. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/BSAIflathead.pdf</p></li>
-<li><p>Kapur, M., Hulson, P. and Williams, B. Assessment of the Pacific Ocean Perch Stock in the Gulf of Alaska. North Pacific Fishery Management Council, 2023. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOApop.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole Stock in the Gulf of Alaska. North Pacific Fishery Management Council, 2023. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOAflathead.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands. North Pacific Fishery Management Council, 2023. https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/BSAIflathead.pdf</p></li>
-<li><p>Kapur, M. and Monnahan, C. Assessment of the Flathead Sole Stock in the Gulf of Alaska. North Pacific Fishery Management Council, 2022. https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/GOAflathead.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands. North Pacific Fishery Management Council, 2022. https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/BSAIflathead.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole Stock in the Gulf of Alaska. North Pacific Fishery Management Council, 2021. https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/GOAflathead.pdf</p></li>
-<li><p>Kapur, M. Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands. North Pacific Fishery Management Council, 2021. https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIflathead.pdf</p></li>
-<li><p>Kapur, M., Lee, Q., Haltuch, M., Gertserva, V., and Hamel, O. Status update of the U.S. sablefish stock in 2021. Pacific Fisheries Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. https://www.pcouncil.org/documents/2021/06/g-5-attachment-5-draft-status-of-sablefish-anoplopoma-fimbria-along-the-us-west-coast-in-2021-electronic-only.pdf/ 108 p.</p></li>
-<li><p>Haltuch, M., Johnson, K., Tolimieri, N, Kapur, M., and Castillo-Jordán, C. Status of the sablefish stock in U.S. waters in 2019. Pacific Fisheries Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. 398 p.&nbsp;https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf</p></li>
-<li><p>Kapur, M., Hamel, O. Catch-only update for China Rockfish in 2019.</p></li>
-<li><p>Adams, G. D., Kapur, M., McQuaw, K., Thurner, S., Hamel, O.S., Stephens, A. &amp; Wetzel, C. R. 2019. Stock Assessment Update: Status of Widow Rockfish (Sebastes entomelas) Along the U.S. West Coast in 2019. Pacific Fishery Management Council, Portland, Oregon. https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf</p></li>
-<li><p>Hamel, O. Kapur, M., Catch-only update for Blackgill Rockfish in 2019.</p></li>
-<li><p>Kapur, M., Fitchett, M., Yau, A., Carvalho F. 2019. 2018 Benchmark Stock Assessment of Main Hawaiian Islands Kona Crab. NOAA Tech Memo. NMFS-PIFSC-77, 114 p.&nbsp;https://doi.org/10.25923/7wf2-f040 Available at: https://www.fisheries.noaa.gov/resource/document/2018-benchmark-stock-assessment-main-hawaiian-islands-kona-crab</p></li>
-<li><p>ISC, 2019 (contributor). 2019 Benchmark stock assessment and future projections for the Western and Central North Pacific striped marlin. Honolulu, Hawaii, USA. Available at: http://isc.fra.go.jp/pdf/ISC19/ISC19_ANNEX11_Stock_Assessment_Report_for_Striped_Marlin.pdf</p></li>
-<li><p>ISC, 2018 (contributor). Stock Assessment of Shortfin Mako Shark in the North Pacific Ocean Through 2016 (No.&nbsp;ISC/18/ANNEX/15). Yeosu, Republic of Korea. Available at: http://isc.fra.go.jp/pdf/ISC18/ISC_18_ANNEX_15_Shortfin_Mako_Shark_Stock_Assessment_FINAL.pdf</p></li>
-<li><p>Langseth, B., Syslo, J., Yau, A., Kapur, M., Brodziak, J., 2018. Stock assessment for the main Hawaiian Islands Deep 7 bottomfish complex in 2018, with catch projections through 2022. NOAA Tech. Memo. NMFS-PIFSC 69, 217. Available at: https://repository.library.noaa.gov/view/noaa/17252</p></li>
-<li><p>Winker, H., Carvalho, F., Kapur, M., Parker, D., Kerwath, S., 2017. JABBA goes IOTC: Just Another Bayesian Biomass Assessment for Indian Ocean Blue shark and swordfish (No.&nbsp;IOTC-2017-WPB15-INF02). Available at: https://www.iotc.org/sites/default/files/documents/2017/10/IOTC-2017-WPM08-11_Rev_1.pdf</p></li>
-</ol>
-<p><strong>Technical Documents Submitted to Fisheries Management Organizations</strong></p>
-<ol type="1">
-<li><p>ICES (contributor), 2024. Joint ICES-SEAwise Workshop to Quality Assure Methods to Incorporate Environmental Factors and Quantifying Ecological Considerations in Management Strategy Evaluation Tools (WKEcoMSE). ICES Scientific Reports. https://doi.org/10.17895/ICES.PUB.26661457</p></li>
-<li><p>Hamel, O., Punt, A.E., Kapur, M. and Maunder, M. 2023. Natural Mortality: Theory, Estimation, and Application in Fishery Stock Assessment Models. U.S. Department of Commerce, NOAA Processed Report NMFSNWFSC-PR-2023-02. https://doi.org/10.25923/xqv2-2g73</p></li>
-<li><p>Kapur, M., Connors, B., DeVore, J., Fenske, K., Haltuch, M., Key, M. 2021. Transboundary Sablefish Management Strategy Evaluation (MSE) Workshop Report. Pacific Fishery Management Council, Supplemental Informational Report 5. https://www.pcouncil.org/documents/2021/06/supplemental-informational-report-5-council-sponsors-successful-sablefish-management-strategy-evaluation-workshop.pdf/</p></li>
-<li><p>Carvalho, F., Kapur, M., Ijima, H. 2019. Comparison between Preliminary Stock Synthesis Models for the 2019 WCNPO Striped Marlin Stock Assessment. http://isc.fra.go.jp/pdf/BILL/ISC19_BILL_2/ISC19_BILLWG2_WP4.pdf</p></li>
-<li><p>Fenske, K. H., Berger, A. M., Connors, B., Cope, J.M., Cox, S. P., Haltuch, M. A., Hanselman, D. H., Kapur, M., Lacko, L., Lunsford , C., Rodgveller, C., and Williams, B. 2019. Report on the 2018 International Sablefish Workshop. U.S. Dep. Commer., NOAA Tech. Memo. NMFS-AFSC-387, 107 p.&nbsp;Available at: https://www.afsc.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-387.pdf</p></li>
-<li><p>Sculley, M., Kapur, M., Yau, A., 2018. Size composition for swordfish Xiphias gladius in the Hawaii-based pelagic longline fishery for 1995-2016 (No.&nbsp;WP-18-003). https://doi.org/10.7289/V5/WP-PIFSC-18-003</p></li>
-<li><p>Sculley, M., Yau, A., Kapur, M., 2018. Standardization of the swordfish Xiphias gladius catch per unit effort data caught by the Hawaii-based longline fishery from 1994-2016 using generalized linear models. (No.&nbsp;WP-18-001). https://doi.org/10.7289/V5/WP-PIFSC-18-001</p></li>
-<li><p>Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L., 2017. Performance evaluation of JABBA-Select against an age-structured simulator and estimation model (No.&nbsp;MARAM/IWS/2017/Linefish/P3 Performance). Cape Town, South Africa. Available at: https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS 2017/MARAM_IWS_2017_Linefish_P3.pdf</p></li>
-<li><p>Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L., 2017. JABBA-Select: an alternative surplus production model to account for changes in selectivity and relative mortality from multiple fisheries (No.&nbsp;MARAM/IWS/2017/Linefish/P2). Cape Town, South Africa. Available at: https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS 2017/MARAM_IWS_2017_Linefish_P2.pdf</p></li>
-<li><p>Kapur, M., Yau, A., 2018. Size Compositions and Sex Ratios of Oceanic Whitetip Sharks and Giant Manta Rays for Longline Fisheries in the Pacific Islands Region (DR-18-012). Honolulu, HI. https://doi.org/10.25923/67hf-bn93</p></li>
-<li><p>Kapur, M., Brodziak, J.A., Fletcher, E.J., Yau, A.J., 2017. Summary of Life History and Stock Assessment Results for Pacific Blue Marlin, Western and Central North Pacific Striped Marlin, and North Pacific Swordfish. (No.&nbsp;WP-17-004). 10.7289/V5/WP-PIFSC-17-004 Available at: http://www.pifsc.noaa.gov/library/pubs/WP-17-004.pdf</p></li>
-<li><p>Sculley, M.S., Brodziak, J.A., Yau, A.J., Kapur, M., 2017. An Exploratory Analysis of Trends in Swordfish (Xiphias gladius) Length Composition Data from the Hawaiian Longline Fishery (No.&nbsp;WP-17-002). 10.7289/V5/WP-PIFSC-17-002. Available at: https://repository.library.noaa.gov/view/noaa/14862/noaa_14862_DS1.pdf</p></li>
-</ol>
+<p>Selected peer-reviewed papers are below; the full list is on <a href="https://scholar.google.com/citations?user=BobRqMkAAAAJ&amp;hl=en">Google Scholar →</a>. This page also collects the stock assessments and technical reports I led or contributed to, which were used directly in U.S. and international fisheries management decisions.</p>
+<section id="papers-preprints" class="level2 listing-section">
+<h2 class="anchored" data-anchor-id="papers-preprints">Papers &amp; preprints</h2>
+<div id="listing-pubs-papers" class="quarto-listing quarto-listing-container-custom">
+<div class="table-responsive">
+<table class="table table-sm pub-table">
+<thead>
+<tr>
+<th class="pub-year">
+Year
+</th>
+<th>
+Publication
+</th>
+<th class="pub-links">
+Links
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="pub-item" id="pub-adept-2026">
+<td class="pub-year">
+2026
+</td>
+<td>
+<div class="pub-title">
+Federation Is Nearly Free, Reasoning Is Not: Tradeoffs for AI Co-Scientists in Protein Characterization Workflows <span class="mk-tag pub-status">Preprint</span>
+</div>
+<div class="pub-authors">
+Kapur, M., Boe, T., Jerger, A., Rigor, P.
+</div>
+<div class="pub-venue">
+arXiv:2608.25215
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://arxiv.org/abs/2608.25215">arXiv</a><a class="mk-tag mk-tag-accent pub-link" href="https://arxiv.org/pdf/2608.25215v1">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-survey-bias-2026">
+<td class="pub-year">
+2026
+</td>
+<td>
+<div class="pub-title">
+Eco-evolutionary drivers of survey bias and consequences for fisheries stock assessment
+</div>
+<div class="pub-authors">
+Kapur, M., Morell, A., &amp; Siple, M.
+</div>
+<div class="pub-venue">
+ICES Journal of Marine Science, 83, fsag022
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1093/icesjms/fsag022">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-hmm-sablefish-2025">
+<td class="pub-year">
+2025
+</td>
+<td>
+<div class="pub-title">
+Hidden Markov mark-recapture modeling highlights transboundary exchange for Northeast Pacific sablefish
+</div>
+<div class="pub-authors">
+Kapur, M., Rogers, L., Goethel, D. R., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 289, 107498
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2025.107498">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-generalized-gamma-2025">
+<td class="pub-year">
+2025
+</td>
+<td>
+<div class="pub-title">
+Testing the validity of lognormal likelihoods for abundance indices using the generalized gamma distribution
+</div>
+<div class="pub-authors">
+Monnahan, C. C., Siple, M. C., Thorson, J. T., Spencer, P. D., Kapur, M., &amp; Hulson, P.-J. F.
+</div>
+<div class="pub-venue">
+ICES Journal of Marine Science, 82(5), fsaf071
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1093/icesjms/fsaf071">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-diagnostics-good-practices-2025">
+<td class="pub-year">
+2025
+</td>
+<td>
+<div class="pub-title">
+Good practices, trade-offs, and precautions for model diagnostics in integrated stock assessments
+</div>
+<div class="pub-authors">
+Kapur, M., Ducharme-Barth, N., Oshima, M., &amp; Carvalho, F.
+</div>
+<div class="pub-venue">
+Fisheries Research, 281, 107206
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2024.107206">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-range-wide-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Range-wide contrast in management outcomes for transboundary Northeast Pacific sablefish
+</div>
+<div class="pub-authors">
+Kapur, M., Haltuch, M., Connors, B., Berger, A., Holt, K., Marshall, K., &amp; Punt, A. E.
+</div>
+<div class="pub-venue">
+Canadian Journal of Fisheries and Aquatic Sciences, 81, 810–827
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1139/cjfas-2024-0008">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-spm-good-practices-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Good practices for surplus production models
+</div>
+<div class="pub-authors">
+Kokkalis, A., Berg, C. W., Kapur, M., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 275, 107010
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2024.107010">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-natural-mortality-review-2023">
+<td class="pub-year">
+2023
+</td>
+<td>
+<div class="pub-title">
+A review of estimation methods for natural mortality and their performance in the context of fishery stock assessment
+</div>
+<div class="pub-authors">
+Maunder, M., Hamel, O., Lee, H., Piner, K., Cope, J., Punt, A. E., Ianelli, J., Castillo-Jordán, C., Kapur, M., &amp; Methot, R.
+</div>
+<div class="pub-venue">
+Fisheries Research, 257, 106489
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2022.106489">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-spatial-reference-points-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+Equilibrium reference point calculations for the next generation of spatial assessments
+</div>
+<div class="pub-authors">
+Kapur, M., Siple, M., Olmos, M., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 244, 106132
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2021.106132">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-diagnostics-cookbook-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+A cookbook for using model diagnostics in integrated stock assessments
+</div>
+<div class="pub-authors">
+Carvalho, F., Winker, H., Courtney, D., Kapur, M., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 240, 105959
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2021.105959">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-growth-2020">
+<td class="pub-year">
+2020
+</td>
+<td>
+<div class="pub-title">
+Oceanographic features delineate growth zonation in Northeast Pacific sablefish
+</div>
+<div class="pub-authors">
+Kapur, M., Haltuch, M., Connors, B., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 222, 105414
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2019.105414">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-jabba-select-2020">
+<td class="pub-year">
+2020
+</td>
+<td>
+<div class="pub-title">
+JABBA-Select: Incorporating life history and fisheries’ selectivity into surplus production models
+</div>
+<div class="pub-authors">
+Winker, H., Carvalho, F., Thorson, J. T., Kell, L. T., Parker, D., Kapur, M., et al.
+</div>
+<div class="pub-venue">
+Fisheries Research, 222, 105355
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2019.105355">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-pelagic-sharks-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Can the status of pelagic shark populations be determined using simple fishery indicators?
+</div>
+<div class="pub-authors">
+Carvalho, F., Lee, H. H., Piner, K. R., Kapur, M., &amp; Clarke, S. C.
+</div>
+<div class="pub-venue">
+Biological Conservation, 228, 195–204
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.biocon.2018.09.034">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-jabba-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+JABBA: Just Another Bayesian Biomass Assessment
+</div>
+<div class="pub-authors">
+Winker, H., Carvalho, F., &amp; Kapur, M.
+</div>
+<div class="pub-venue">
+Fisheries Research, 204, 275–288
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1016/j.fishres.2018.03.010">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-coral-reef-fishes-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Bottom-up processes mediated by social systems drive demographic traits of coral-reef fishes
+</div>
+<div class="pub-authors">
+Taylor, B. M., Brandl, S. J., Kapur, M., et al.
+</div>
+<div class="pub-venue">
+Ecology, 99, 642–651
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1002/ecy.2127">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-tropical-climate-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+Simulating future climate impacts on tropical fisheries: are contemporary spatial fishery management strategies sufficient?
+</div>
+<div class="pub-authors">
+Kapur, M., &amp; Franklin, E. C.
+</div>
+<div class="pub-venue">
+Canadian Journal of Fisheries and Aquatic Sciences, 74, 1974–1989
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.1139/cjfas-2016-0200">DOI</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="stock-assessments-used-in-fisheries-management" class="level2 listing-section">
+<h2 class="anchored" data-anchor-id="stock-assessments-used-in-fisheries-management">Stock assessments used in fisheries management</h2>
+<div id="listing-pubs-assessments" class="quarto-listing quarto-listing-container-custom">
+<div class="table-responsive">
+<table class="table table-sm pub-table">
+<thead>
+<tr>
+<th class="pub-year">
+Year
+</th>
+<th>
+Publication
+</th>
+<th class="pub-links">
+Links
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="pub-item" id="pub-ai-pcod-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Pacific Cod stock in the Aleutian Islands
+</div>
+<div class="pub-authors">
+Spies, I., Kapur, M., Barbeaux, S., Haltuch, M., Hulson, P., Ortiz, I., Spencer, L., and Lowe, S.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/AIpcod.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-goa-flathead-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole Stock in the Gulf of Alaska
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/GOAflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-bsai-flathead-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2024/BSAIflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-goa-pop-2023">
+<td class="pub-year">
+2023
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Pacific Ocean Perch Stock in the Gulf of Alaska
+</div>
+<div class="pub-authors">
+Kapur, M., Hulson, P. and Williams, B.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOApop.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-goa-flathead-2023">
+<td class="pub-year">
+2023
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole Stock in the Gulf of Alaska
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/GOAflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-bsai-flathead-2023">
+<td class="pub-year">
+2023
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.npfmc.org/wp-content/PDFdocuments/SAFE/2023/BSAIflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-goa-flathead-2022">
+<td class="pub-year">
+2022
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole Stock in the Gulf of Alaska
+</div>
+<div class="pub-authors">
+Kapur, M. and Monnahan, C.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/GOAflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-bsai-flathead-2022">
+<td class="pub-year">
+2022
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/BSAIflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-goa-flathead-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole Stock in the Gulf of Alaska
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/GOAflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-bsai-flathead-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+Assessment of the Flathead Sole-Bering flounder Stock in the Bering Sea and Aleutian Islands
+</div>
+<div class="pub-authors">
+Kapur, M.
+</div>
+<div class="pub-venue">
+North Pacific Fishery Management Council
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIflathead.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-update-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+Status update of the U.S. sablefish stock in 2021
+</div>
+<div class="pub-authors">
+Kapur, M., Lee, Q., Haltuch, M., Gertseva, V., and Hamel, O.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. 108 p.
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.pcouncil.org/documents/2021/06/g-5-attachment-5-draft-status-of-sablefish-anoplopoma-fimbria-along-the-us-west-coast-in-2021-electronic-only.pdf/">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-status-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Status of the sablefish stock in U.S. waters in 2019
+</div>
+<div class="pub-authors">
+Haltuch, M., Johnson, K., Tolimieri, N., Kapur, M., and Castillo-Jordán, C.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, 7700 Ambassador Place NE, Suite 200, Portland, OR. 398 p.
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-china-rockfish-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Catch-only update for China Rockfish in 2019
+</div>
+<div class="pub-authors">
+Kapur, M., Hamel, O.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, 7700 NE Ambassador Place, Suite 101, Portland, OR 97220-1384
+</div>
+</td>
+<td class="pub-links">
+</td>
+</tr>
+<tr class="pub-item" id="pub-widow-rockfish-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Stock Assessment Update: Status of Widow Rockfish (Sebastes entomelas) Along the U.S. West Coast in 2019
+</div>
+<div class="pub-authors">
+Adams, G. D., Kapur, M., McQuaw, K., Thurner, S., Hamel, O.S., Stephens, A. &amp; Wetzel, C. R.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, Portland, Oregon
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-blackgill-rockfish-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Catch-only update for Blackgill Rockfish in 2019
+</div>
+<div class="pub-authors">
+Hamel, O., Kapur, M.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, 7700 NE Ambassador Place, Suite 101, Portland, OR 97220-1384
+</div>
+</td>
+<td class="pub-links">
+</td>
+</tr>
+<tr class="pub-item" id="pub-kona-crab-2018">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+2018 Benchmark Stock Assessment of Main Hawaiian Islands Kona Crab
+</div>
+<div class="pub-authors">
+Kapur, M., Fitchett, M., Yau, A., Carvalho, F.
+</div>
+<div class="pub-venue">
+NOAA Tech Memo. NMFS-PIFSC-77, 114 p.
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.25923/7wf2-f040">DOI</a><a class="mk-tag mk-tag-accent pub-link" href="https://www.fisheries.noaa.gov/resource/document/2018-benchmark-stock-assessment-main-hawaiian-islands-kona-crab">Report</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-striped-marlin-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+2019 Benchmark stock assessment and future projections for the Western and Central North Pacific striped marlin
+</div>
+<div class="pub-authors">
+ISC (contributor)
+</div>
+<div class="pub-venue">
+Honolulu, Hawaii, USA
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="http://isc.fra.go.jp/pdf/ISC19/ISC19_ANNEX11_Stock_Assessment_Report_for_Striped_Marlin.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-shortfin-mako-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Stock Assessment of Shortfin Mako Shark in the North Pacific Ocean Through 2016
+</div>
+<div class="pub-authors">
+ISC (contributor)
+</div>
+<div class="pub-venue">
+No.&nbsp;ISC/18/ANNEX/15. Yeosu, Republic of Korea
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="http://isc.fra.go.jp/pdf/ISC18/ISC_18_ANNEX_15_Shortfin_Mako_Shark_Stock_Assessment_FINAL.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-deep7-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Stock assessment for the main Hawaiian Islands Deep 7 bottomfish complex in 2018, with catch projections through 2022
+</div>
+<div class="pub-authors">
+Langseth, B., Syslo, J., Yau, A., Kapur, M., Brodziak, J.
+</div>
+<div class="pub-venue">
+NOAA Tech. Memo. NMFS-PIFSC 69, 217
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://repository.library.noaa.gov/view/noaa/17252">Report</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-jabba-iotc-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+JABBA goes IOTC: Just Another Bayesian Biomass Assessment for Indian Ocean Blue shark and swordfish
+</div>
+<div class="pub-authors">
+Winker, H., Carvalho, F., Kapur, M., Parker, D., Kerwath, S.
+</div>
+<div class="pub-venue">
+No.&nbsp;IOTC-2017-WPB15-INF02
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.iotc.org/sites/default/files/documents/2017/10/IOTC-2017-WPM08-11_Rev_1.pdf">PDF</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="technical-reports-workshop-documents" class="level2 listing-section">
+<h2 class="anchored" data-anchor-id="technical-reports-workshop-documents">Technical reports &amp; workshop documents</h2>
+<div id="listing-pubs-technical" class="quarto-listing quarto-listing-container-custom">
+<div class="table-responsive">
+<table class="table table-sm pub-table">
+<thead>
+<tr>
+<th class="pub-year">
+Year
+</th>
+<th>
+Publication
+</th>
+<th class="pub-links">
+Links
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="pub-item" id="pub-ices-wkecomse-2024">
+<td class="pub-year">
+2024
+</td>
+<td>
+<div class="pub-title">
+Joint ICES-SEAwise Workshop to Quality Assure Methods to Incorporate Environmental Factors and Quantifying Ecological Considerations in Management Strategy Evaluation Tools (WKEcoMSE)
+</div>
+<div class="pub-authors">
+ICES (contributor)
+</div>
+<div class="pub-venue">
+ICES Scientific Reports
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.17895/ICES.PUB.26661457">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-natural-mortality-2023">
+<td class="pub-year">
+2023
+</td>
+<td>
+<div class="pub-title">
+Natural Mortality: Theory, Estimation, and Application in Fishery Stock Assessment Models
+</div>
+<div class="pub-authors">
+Hamel, O., Punt, A.E., Kapur, M. and Maunder, M.
+</div>
+<div class="pub-venue">
+U.S. Department of Commerce, NOAA Processed Report NMFS-NWFSC-PR-2023-02
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.25923/xqv2-2g73">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-mse-workshop-2021">
+<td class="pub-year">
+2021
+</td>
+<td>
+<div class="pub-title">
+Transboundary Sablefish Management Strategy Evaluation (MSE) Workshop Report
+</div>
+<div class="pub-authors">
+Kapur, M., Connors, B., DeVore, J., Fenske, K., Haltuch, M., Key, M.
+</div>
+<div class="pub-venue">
+Pacific Fishery Management Council, Supplemental Informational Report 5
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.pcouncil.org/documents/2021/06/supplemental-informational-report-5-council-sponsors-successful-sablefish-management-strategy-evaluation-workshop.pdf/">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-striped-marlin-ss-2019">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Comparison between Preliminary Stock Synthesis Models for the 2019 WCNPO Striped Marlin Stock Assessment
+</div>
+<div class="pub-authors">
+Carvalho, F., Kapur, M., Ijima, H.
+</div>
+<div class="pub-venue">
+ISC Billfish Working Group, ISC19/BILLWG2/WP4
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="http://isc.fra.go.jp/pdf/BILL/ISC19_BILL_2/ISC19_BILLWG2_WP4.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-sablefish-workshop-2018">
+<td class="pub-year">
+2019
+</td>
+<td>
+<div class="pub-title">
+Report on the 2018 International Sablefish Workshop
+</div>
+<div class="pub-authors">
+Fenske, K. H., Berger, A. M., Connors, B., Cope, J.M., Cox, S. P., Haltuch, M. A., Hanselman, D. H., Kapur, M., Lacko, L., Lunsford, C., Rodgveller, C., and Williams, B.
+</div>
+<div class="pub-venue">
+U.S. Dep. Commer., NOAA Tech. Memo. NMFS-AFSC-387, 107 p.
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://www.afsc.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-387.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-swordfish-size-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Size composition for swordfish Xiphias gladius in the Hawaii-based pelagic longline fishery for 1995-2016
+</div>
+<div class="pub-authors">
+Sculley, M., Kapur, M., Yau, A.
+</div>
+<div class="pub-venue">
+No.&nbsp;WP-18-003
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.7289/V5/WP-PIFSC-18-003">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-swordfish-cpue-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Standardization of the swordfish Xiphias gladius catch per unit effort data caught by the Hawaii-based longline fishery from 1994-2016 using generalized linear models
+</div>
+<div class="pub-authors">
+Sculley, M., Yau, A., Kapur, M.
+</div>
+<div class="pub-venue">
+No.&nbsp;WP-18-001
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.7289/V5/WP-PIFSC-18-001">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-oceanic-whitetip-2018">
+<td class="pub-year">
+2018
+</td>
+<td>
+<div class="pub-title">
+Size Compositions and Sex Ratios of Oceanic Whitetip Sharks and Giant Manta Rays for Longline Fisheries in the Pacific Islands Region
+</div>
+<div class="pub-authors">
+Kapur, M., Yau, A.
+</div>
+<div class="pub-venue">
+DR-18-012. Honolulu, HI
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.25923/67hf-bn93">DOI</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-jabba-select-p3-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+Performance evaluation of JABBA-Select against an age-structured simulator and estimation model
+</div>
+<div class="pub-authors">
+Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L.
+</div>
+<div class="pub-venue">
+No.&nbsp;MARAM/IWS/2017/Linefish/P3 Performance. Cape Town, South Africa
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Linefish_P3.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-jabba-select-p2-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+JABBA-Select: an alternative surplus production model to account for changes in selectivity and relative mortality from multiple fisheries
+</div>
+<div class="pub-authors">
+Winker, H., Carvalho, F., Thorson, J.T., Kapur, M., Parker, D., Kerwath, S., Booth, A.J., Kell, L.
+</div>
+<div class="pub-venue">
+No.&nbsp;MARAM/IWS/2017/Linefish/P2. Cape Town, South Africa
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Linefish_P2.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-billfish-summary-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+Summary of Life History and Stock Assessment Results for Pacific Blue Marlin, Western and Central North Pacific Striped Marlin, and North Pacific Swordfish
+</div>
+<div class="pub-authors">
+Kapur, M., Brodziak, J.A., Fletcher, E.J., Yau, A.J.
+</div>
+<div class="pub-venue">
+No.&nbsp;WP-17-004
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.7289/V5/WP-PIFSC-17-004">DOI</a><a class="mk-tag mk-tag-accent pub-link" href="http://www.pifsc.noaa.gov/library/pubs/WP-17-004.pdf">PDF</a>
+</td>
+</tr>
+<tr class="pub-item" id="pub-swordfish-length-2017">
+<td class="pub-year">
+2017
+</td>
+<td>
+<div class="pub-title">
+An Exploratory Analysis of Trends in Swordfish (Xiphias gladius) Length Composition Data from the Hawaiian Longline Fishery
+</div>
+<div class="pub-authors">
+Sculley, M.S., Brodziak, J.A., Yau, A.J., Kapur, M.
+</div>
+<div class="pub-venue">
+No.&nbsp;WP-17-002
+</div>
+</td>
+<td class="pub-links">
+<a class="mk-tag mk-tag-accent pub-link" href="https://doi.org/10.7289/V5/WP-PIFSC-17-002">DOI</a><a class="mk-tag mk-tag-accent pub-link" href="https://repository.library.noaa.gov/view/noaa/14862/noaa_14862_DS1.pdf">PDF</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+
 
 
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -593,6 +1850,52 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ © 2026 Maia S. Kapur
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:%6B%61%70%75%72%2E%6D%72%40%67%6D%61%69%6C%2E%63%6F%6D">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=BobRqMkAAAAJ&amp;hl=en">
+      <i class="bi bi-mortarboard" role="img" aria-label="Google Scholar">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mkapur">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/maiakapur/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0000-0002-1781-169X">
+<p><i class="fa-brands fa-orcid" aria-label="orcid"></i></p>
+</a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

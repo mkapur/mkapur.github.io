@@ -3,6 +3,7 @@ title: "Video: Invited talk to the Policy Simulation Library"
 editor: visual
 date: "2023-10-31"
 image: 220234.png
+categories: [talks and videos]
 ---
 
 {{< video https://www.youtube.com/watch?v=tnaV0iXIvwk >}}

@@ -3,7 +3,7 @@ title: "How I studied for my PhD General Exam"
 author: "MSK"
 date: '2020-06-04'
 slug: how-studied-general
-categories: []
+categories: [writing, career]
 tags: []
 subtitle: ''
 summary: ''

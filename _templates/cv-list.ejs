@@ -1,0 +1,17 @@
+<% /*
+  al-folio-style CV rows for data/cv.yml (and past projects from data/projects.yml).
+  Left: dates (or year) in a narrow muted column. Right: main line, organization, muted line, details.
+  template-params: hideEmpty: true  -> emit the empty marker so CSS hides the whole section.
+                   noDates: true    -> single column, no dates (used for education).
+  NOTE: Quarto passes template output through Markdown. Keep HTML unindented, no blank lines.
+*/ %>
+<% const p = (typeof templateParams !== 'undefined' && templateParams) || {}; %>
+<% const yr = (d) => { const m = String(d || '').match(/\d{4}/); return m ? m[0] : ''; }; %>
+<% if (items.length === 0) { %>
+<% if (p.hideEmpty) { %><div class="pub-list-empty"></div><% } %>
+<% } else { %>
+<div class="cv-list">
+<% for (const item of items) { const main = item.degree || item.title || item.role || item.name; const org = item.institution || item.organization; const muted = item.field || item.group || item.note || item.subtitle; const left = item.dates || item.year || yr(item.date); let details = item.details; if (details && !Array.isArray(details)) details = [details]; %><div class="cv-row<%= p.noDates ? ' cv-row-nodates' : '' %>"><% if (!p.noDates) { %><div class="cv-dates"><%= left %></div><% } %><div class="cv-body"><div class="cv-main"><% if (item.path) { %><a href="<%= item.path %>"><%= main %></a><% } else { %><%= main %><% } %></div><% if (org) { %><div class="cv-org"><%= org %></div><% } %><% if (muted) { %><div class="cv-muted"><%= muted %></div><% } %><% if (item.description) { %><div class="cv-desc"><%= item.description %></div><% } %><% if (details) { %><ul class="cv-details"><% for (const d of details) { %><li><%= d %></li><% } %></ul><% } %></div></div>
+<% } %>
+</div>
+<% } %>

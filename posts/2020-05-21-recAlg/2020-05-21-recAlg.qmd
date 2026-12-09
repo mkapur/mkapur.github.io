@@ -3,7 +3,7 @@ title: "Some Algebra for Equilibrium Recruitment"
 author: "MSK"
 date: '2020-05-21'
 slug: some-rec-algebra
-categories: []
+categories: [writing, fisheries]
 tags: []
 subtitle: ''
 summary: ''

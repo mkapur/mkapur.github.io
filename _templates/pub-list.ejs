@@ -1,0 +1,24 @@
+<% /*
+  Publication table for data/publications.yml.
+  Columns: Year | Publication (title, authors, venue) | Links (outlined accent tags).
+  Non-published entries get an outlined status tag (Preprint / In review) next to the title.
+  Colors come from the --mk-* theme variables (see styles.css).
+  When no items match, emits an empty marker so CSS can hide the whole section
+  (see .listing-section:has(.pub-list-empty) in styles.css).
+  NOTE: Quarto passes template output through Markdown. Keep the HTML below
+  unindented and without blank lines, or rows turn into code blocks.
+*/ %>
+<% const statusLabel = { preprint: 'Preprint', 'in-review': 'In review' }; %>
+<% if (items.length === 0) { %>
+<div class="pub-list-empty"></div>
+<% } else { %>
+<div class="table-responsive">
+<table class="table table-sm pub-table">
+<thead><tr><th class="pub-year">Year</th><th>Publication</th><th class="pub-links">Links</th></tr></thead>
+<tbody>
+<% for (const item of items) { %><tr class="pub-item" id="pub-<%= item.id %>"><td class="pub-year"><%= item.year %></td><td><div class="pub-title"><%= item.title %><% if (statusLabel[item.status]) { %> <span class="mk-tag pub-status"><%= statusLabel[item.status] %></span><% } %></div><div class="pub-authors"><%= item.authors %></div><% if (item.venue) { %><div class="pub-venue"><%= item.venue %></div><% } %></td><td class="pub-links"><% if (item.links) { for (const link of item.links) { %><a class="mk-tag mk-tag-accent pub-link" href="<%= link.url %>"><%= link.label %></a><% } } %></td></tr>
+<% } %>
+</tbody>
+</table>
+</div>
+<% } %>

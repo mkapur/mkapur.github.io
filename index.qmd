@@ -23,11 +23,13 @@ listing:
 
 ::: {.home-intro}
 ::: {.home-bio}
-I build ways to tell when a model's output can be trusted enough to act on, in autonomous laboratories that use AI-driven science workflows, mostly for the earth and life sciences.
+I work on figuring out when a model's output can be trusted enough to act on in autonomous laboratories that use AI-driven science workflows, mostly for the earth and life sciences.
 
 I'm a data scientist at Pacific Northwest National Laboratory. I lead computer-vision transformer work on scientific data, co-lead EMSL's [Assured AI Campaigns and research](https://www.emsl.pnnl.gov/proposals/type/community-science-campaigns/assured-si-autonomous-biology) on trust in self-driving/autonomous biology, and build open tools that connect scientists and their agents to facility-scale resources.
 
-Before PNNL I worked in industrial fisheries management. I produced forecasts & inferential science that directly informed decisions on $100mm assets, and led the development of diagnostics and model evals now used for scientific decision-making in more than nineteen countries. I received my PhD from the School of Aquatic and Fisheries Science at the University of Washington ([Punt Lab](https://sites.uw.edu/puntlab/research/research-themes/)), supported by an NMFS–Sea Grant Population Dynamics Fellowship.
+Before PNNL I worked in industrial fisheries management. I produced forecasts & inferential science that directly informed decisions on $100mm assets. My main focus was the development of diagnostics and model eval software now used for scientific decision-making in more than nineteen countries. 
+
+I received my PhD from the School of Aquatic and Fisheries Science at the University of Washington ([Punt Lab](https://sites.uw.edu/puntlab/research/research-themes/)), supported by an NMFS–Sea Grant Population Dynamics Fellowship.
 :::
 
 ::: {.home-photo}

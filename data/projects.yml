@@ -14,7 +14,7 @@
   description: >
     A controlled benchmark of AI co-scientist workflows for protein-function
     prediction, weighing accuracy against cost and run-to-run consistency to
-    show when reasoning is worth it.
+    show reasoning tradeoffs.
   categories: [agent evaluation, reproducibility, protein function]
   status: active
   date: 2026-08-25
@@ -24,11 +24,10 @@
   path: https://www.emsl.pnnl.gov/proposals/type/community-science-campaigns/assured-si-autonomous-biology
   image: images/projects/assured-si.png
   image-alt: "An autonomous experiment loop whose records feed an independent assurance check."
-  subtitle: "Campaign co-lead"
+  subtitle: "Campaign lead"
   description: >
-    An EMSL community campaign building an independent trust layer for
-    self-driving biology labs: diagnostics, a shared reporting standard, and a
-    cross-lab reference dataset.
+    An EMSL community campaign building an independent assurance layer for
+    self-driving biology labs.
   categories: [scientific assurance, uncertainty quantification, self-driving labs]
   status: active
   date: 2026-11-05
@@ -38,10 +37,10 @@
   path: https://emsl-computing.github.io/BASALT-Schema/
   image: images/projects/basalt.png
   image-alt: "Data provenance chain from sample to run to processing to data product, with an arrow tracing back to the sample."
-  subtitle: "Co-developer"       # 3rd of 8 authors on the v0.1.0 release (Zenodo 10.5281/zenodo.21893602)
+  subtitle: "Data Modeling Lead"       # 3rd of 8 authors on the v0.1.0 release (Zenodo 10.5281/zenodo.21893602)
   description: >
-    A shared data schema for EMSL's environmental and microbial measurements,
-    so every data product can be traced back to its original sample.
+    A shared linkML schema for EMSL's environmental and microbial measurements,
+    allowing multi-modal data products to be traced back to their original samples.
   categories: [provenance, reusable data, interoperability]
   status: active
   date: 2026-08-11           # v0.1.0 public release
